@@ -1,0 +1,305 @@
+begin container
+   name           : com.yrell.spin
+   type           : 2
+   num-references : 59
+   timestamp      : 1794830000
+   owner          : com.yrell
+   last-changed   : ARSERVER
+   export-version : 12
+   object-prop    : 5\90019\2\10\90016\4\1\1\90002\4\14\com.yrell.spin\90021\4\14\com.yrell.spin\90015\2\4\
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32847
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 14
+   datatype       : 1
+   value          : 4\23\com.yrell.spin:DemoCase\
+}
+reference {
+   type           : 32833
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 32841
+   datatype       : 1
+   value          : 4\4\379;\
+}
+reference {
+   type           : 32842
+   datatype       : 1
+   value          : 2\128\
+}
+reference {
+   type           : 2
+   datatype       : 0
+   object         : com.yrell.spin:DemoCase
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32847
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 14
+   datatype       : 1
+   value          : 4\25\com.yrell.spin:DemoPerson\
+}
+reference {
+   type           : 32833
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 32841
+   datatype       : 1
+   value          : 4\4\379;\
+}
+reference {
+   type           : 32842
+   datatype       : 1
+   value          : 2\128\
+}
+reference {
+   type           : 2
+   datatype       : 0
+   object         : com.yrell.spin:DemoPerson
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32847
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 14
+   datatype       : 1
+   value          : 4\23\com.yrell.spin:DemoTask\
+}
+reference {
+   type           : 32833
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 32841
+   datatype       : 1
+   value          : 4\4\379;\
+}
+reference {
+   type           : 32842
+   datatype       : 1
+   value          : 2\128\
+}
+reference {
+   type           : 2
+   datatype       : 0
+   object         : com.yrell.spin:DemoTask
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32847
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 14
+   datatype       : 1
+   value          : 4\24\com.yrell.spin:DemoPrize\
+}
+reference {
+   type           : 32833
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 32841
+   datatype       : 1
+   value          : 4\4\379;\
+}
+reference {
+   type           : 32842
+   datatype       : 1
+   value          : 2\128\
+}
+reference {
+   type           : 2
+   datatype       : 0
+   object         : com.yrell.spin:DemoPrize
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32849
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 16
+   datatype       : 1
+   value          : 4\27\com.yrell.spin:Spin Demo 01\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32849
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 16
+   datatype       : 1
+   value          : 4\27\com.yrell.spin:Spin Demo 02\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32849
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 16
+   datatype       : 1
+   value          : 4\27\com.yrell.spin:Spin Demo 03\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32849
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 16
+   datatype       : 1
+   value          : 4\27\com.yrell.spin:Spin Demo 04\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32849
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 16
+   datatype       : 1
+   value          : 4\27\com.yrell.spin:Spin Demo 05\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32849
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 16
+   datatype       : 1
+   value          : 4\27\com.yrell.spin:Spin Demo 06\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32849
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 16
+   datatype       : 1
+   value          : 4\27\com.yrell.spin:Spin Demo 07\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32849
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 16
+   datatype       : 1
+   value          : 4\27\com.yrell.spin:Spin Demo 08\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32849
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 16
+   datatype       : 1
+   value          : 4\31\com.yrell.spin:BMC Modern Shell\
+}
+end

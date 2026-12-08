@@ -1,0 +1,1730 @@
+{
+  "DemoCase": [
+    {
+      "id": "AR-1001",
+      "recordId": "DDEFFBFBICNJADNAOCDPAKCBBPEFNJOM",
+      "label": "AR-1001",
+      "description": "Behörighet till ekonomisystem",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1002",
+      "recordId": "JDDNKAIBADJNGCEMGFDACNAENLHJLMDO",
+      "label": "AR-1002",
+      "description": "Problem med VPN-anslutning",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1003",
+      "recordId": "LLFEEONBADPOJPMNFABDKBOGJDABGHBI",
+      "label": "AR-1003",
+      "description": "Beställning av ny dator",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1004",
+      "recordId": "IGHJGGNDOLBLEAJODNPDDADKEHBCJLGE",
+      "label": "AR-1004",
+      "description": "Fel vid inloggning",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1005",
+      "recordId": "ECKGFHEJLFPHJNKLNLJLNONEEFLGLPPP",
+      "label": "AR-1005",
+      "description": "Återställning av lösenord",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1006",
+      "recordId": "LIFPAPNGFHBHHMPIJCBOPLKNOGCBNEAL",
+      "label": "AR-1006",
+      "description": "Uppdatering av klient",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1007",
+      "recordId": "HNKLOIICEKLHEDELFBNLAJCJOCGGHNNK",
+      "label": "AR-1007",
+      "description": "Fel i integration",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1008",
+      "recordId": "JJIDOJKOEKLNLILPMACDPGPKMIBDPBGE",
+      "label": "AR-1008",
+      "description": "Fråga om licens",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1009",
+      "recordId": "LLNEIKNFJDABEFEMBCCFLLHNEJAHHDBO",
+      "label": "AR-1009",
+      "description": "Ny gruppbehörighet",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1010",
+      "recordId": "BHIJMLFOPKCEEPNGNOGGJDCFKOEDJOFG",
+      "label": "AR-1010",
+      "description": "Problem med skrivare",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1011",
+      "recordId": "OINIBMFDPLEACCKMAPIAICNBOAAELDKO",
+      "label": "AR-1011",
+      "description": "Avvikelse i rapport",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1012",
+      "recordId": "DMOLKNFOMBIGMNFJLLLKCMLPOPLDHBFJ",
+      "label": "AR-1012",
+      "description": "Konfigurera e-post",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1013",
+      "recordId": "CJAODBDAOMCMJPHDPIPGIOKMGGFEMAHJ",
+      "label": "AR-1013",
+      "description": "Behörighet till ekonomisystem",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1014",
+      "recordId": "JAMNBBHHMGJLPBCAHPFFOHPEFJCEIPIA",
+      "label": "AR-1014",
+      "description": "Problem med VPN-anslutning",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1015",
+      "recordId": "OHLCODADLOOFOHNNLPNBFOGBAEDBFJBB",
+      "label": "AR-1015",
+      "description": "Beställning av ny dator",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1016",
+      "recordId": "MANAMKDFPKHDIFBCAMHMMMFKNDOOEGMG",
+      "label": "AR-1016",
+      "description": "Fel vid inloggning",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1017",
+      "recordId": "BPGDKLPJMKAPCGAGKNEMPKDOBDEFFEAP",
+      "label": "AR-1017",
+      "description": "Återställning av lösenord",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1018",
+      "recordId": "IILPFILBOEDLFNCAPPBKLPCHCICCPEMJ",
+      "label": "AR-1018",
+      "description": "Uppdatering av klient",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1019",
+      "recordId": "FNPPPHFJAKJBKOPONMPIALOKLMKIEAHB",
+      "label": "AR-1019",
+      "description": "Fel i integration",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1020",
+      "recordId": "MEPNNNDCHGMEHLMINILCAEOHAFJPPGDG",
+      "label": "AR-1020",
+      "description": "Fråga om licens",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1021",
+      "recordId": "HDGCFFOJABJNDDLNDLEFBMDMCEJMLEBL",
+      "label": "AR-1021",
+      "description": "Ny gruppbehörighet",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1022",
+      "recordId": "CFIBCJBMDBHPJDGINJHFDCPADJLDDJJB",
+      "label": "AR-1022",
+      "description": "Problem med skrivare",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1023",
+      "recordId": "AOFBKKCKEJGLPHALJDLBIDCLGGHJIHDF",
+      "label": "AR-1023",
+      "description": "Avvikelse i rapport",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1024",
+      "recordId": "LELPIKKJFDLEDIOGLHCHMOLEOPGMDCAP",
+      "label": "AR-1024",
+      "description": "Konfigurera e-post",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1025",
+      "recordId": "MBEKOOOKNNIEIAKCFMDEFHEBHOFNKOAJ",
+      "label": "AR-1025",
+      "description": "Behörighet till ekonomisystem",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1026",
+      "recordId": "LPFIKLMBOGJIGGPMOJKGDHMGFLHFIIBH",
+      "label": "AR-1026",
+      "description": "Problem med VPN-anslutning",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1027",
+      "recordId": "HLNGAPNKDDEHNBPCJLICADDCJAHLEODM",
+      "label": "AR-1027",
+      "description": "Beställning av ny dator",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1028",
+      "recordId": "NJAMMOFAOOPOHKJMNEOIIAKGPAJACCOB",
+      "label": "AR-1028",
+      "description": "Fel vid inloggning",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1029",
+      "recordId": "JJKJPPNFODGJHLAKGMOGHECMAJHAGKNC",
+      "label": "AR-1029",
+      "description": "Återställning av lösenord",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1030",
+      "recordId": "IEADPCBBMIDKPIMONAGCEJCFOEEPAKKP",
+      "label": "AR-1030",
+      "description": "Uppdatering av klient",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1031",
+      "recordId": "EJMINCPJHHNBBCDBFLPNPMNNGAHDACBD",
+      "label": "AR-1031",
+      "description": "Fel i integration",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1032",
+      "recordId": "OODBEGOIAKJNDCGKBAMBGHANKNDEAJIO",
+      "label": "AR-1032",
+      "description": "Fråga om licens",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1033",
+      "recordId": "LLEAEKAJEOMHKMMODHLLBAFIABMOHHOB",
+      "label": "AR-1033",
+      "description": "Ny gruppbehörighet",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1034",
+      "recordId": "MCEMHCNAOJKNGOCDKJJJKMPEPGBMIEKD",
+      "label": "AR-1034",
+      "description": "Problem med skrivare",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1035",
+      "recordId": "DLDNLFFIJPJCAAHILEMPFIHMBAKKJBFD",
+      "label": "AR-1035",
+      "description": "Avvikelse i rapport",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1036",
+      "recordId": "LCIPCDEBCICOEPAMBIJHNOKGPDNJPDIP",
+      "label": "AR-1036",
+      "description": "Konfigurera e-post",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1037",
+      "recordId": "LBCOALJFDPHBMPNOMEPDCPLCMAGIHHLG",
+      "label": "AR-1037",
+      "description": "Behörighet till ekonomisystem",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1038",
+      "recordId": "IENGOOFEIMCBOOAGIFFLDEMCEFEGFGCO",
+      "label": "AR-1038",
+      "description": "Problem med VPN-anslutning",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1039",
+      "recordId": "BGMPLDJMNGFMNENDNGACBIOOIAMEKBNK",
+      "label": "AR-1039",
+      "description": "Beställning av ny dator",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1040",
+      "recordId": "PMFINHMJGMDGICNLEMEBFCMBLPKDOENN",
+      "label": "AR-1040",
+      "description": "Fel vid inloggning",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1041",
+      "recordId": "OFOFKCLKKDDIBCNGEMEMBPHPLADHHPPN",
+      "label": "AR-1041",
+      "description": "Återställning av lösenord",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1042",
+      "recordId": "OHNLFFFHBILEKAENFNKAIHKKPCDLKFGJ",
+      "label": "AR-1042",
+      "description": "Uppdatering av klient",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1043",
+      "recordId": "DBFBJPILMMICNBDBFMCDCMMNIOKCBCCB",
+      "label": "AR-1043",
+      "description": "Fel i integration",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1044",
+      "recordId": "MIKPHBEFEAPLECCANHILJJFFPBMJIMOM",
+      "label": "AR-1044",
+      "description": "Fråga om licens",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1045",
+      "recordId": "CIJDAGJAKFOJJEHLLJCJOLMGILONNEAE",
+      "label": "AR-1045",
+      "description": "Ny gruppbehörighet",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1046",
+      "recordId": "AAMAEGKIODHCNOHBGOCIAMIBKHHHPAEE",
+      "label": "AR-1046",
+      "description": "Problem med skrivare",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1047",
+      "recordId": "DCGLMLJJLBIMHFCMJNHMKLEGBEBDNCIF",
+      "label": "AR-1047",
+      "description": "Avvikelse i rapport",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1048",
+      "recordId": "NJCIINKHFKILHMMPIMDDFKNIMFEJIMDJ",
+      "label": "AR-1048",
+      "description": "Konfigurera e-post",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1049",
+      "recordId": "MCJGBAGDLIFAMOPBOMJGMOFPGBCOOJNM",
+      "label": "AR-1049",
+      "description": "Behörighet till ekonomisystem",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1050",
+      "recordId": "NKLMNCOEDPOINHNBHICPMMGBIBFDJIGK",
+      "label": "AR-1050",
+      "description": "Problem med VPN-anslutning",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1051",
+      "recordId": "PLJIGEDPKHEMKAFIKMCIIIILCNIBNKID",
+      "label": "AR-1051",
+      "description": "Beställning av ny dator",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1052",
+      "recordId": "JCMEMIAECHIAMNKPOMPIMLENHMDILMHL",
+      "label": "AR-1052",
+      "description": "Fel vid inloggning",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1053",
+      "recordId": "PLLGPLCDMOGMNJGDAOFBPGOBFMKDAMBN",
+      "label": "AR-1053",
+      "description": "Återställning av lösenord",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1054",
+      "recordId": "GAPNOHELCONDPIPBBOEKAKMJCIAGKHGN",
+      "label": "AR-1054",
+      "description": "Uppdatering av klient",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1055",
+      "recordId": "EMFAALAAMKELOICJGKFBBAPFMMAGIJOB",
+      "label": "AR-1055",
+      "description": "Fel i integration",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1056",
+      "recordId": "CGGAEPGPDLKCPEBMGICJBLKLAIEIJEAB",
+      "label": "AR-1056",
+      "description": "Fråga om licens",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1057",
+      "recordId": "EBJEOFDCNNMAKLGJJPOFLMFPFMEJJFIN",
+      "label": "AR-1057",
+      "description": "Ny gruppbehörighet",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1058",
+      "recordId": "FMDOMLHOPFEGPEHCCFKPMCLFCLEPJKON",
+      "label": "AR-1058",
+      "description": "Problem med skrivare",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1059",
+      "recordId": "BGCONACDFBNOOAGAIPHDAGOFPLIONPOC",
+      "label": "AR-1059",
+      "description": "Avvikelse i rapport",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1060",
+      "recordId": "KANLBEFIIHFEMMOMLLPGLJCNMCPBMGFD",
+      "label": "AR-1060",
+      "description": "Konfigurera e-post",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1061",
+      "recordId": "EJDJFNJEBLFBPJMPMHBBIKNKECNNAGLL",
+      "label": "AR-1061",
+      "description": "Behörighet till ekonomisystem",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1062",
+      "recordId": "LMHGHIBPMEHACHINMJONPDEKOPGPLBLH",
+      "label": "AR-1062",
+      "description": "Problem med VPN-anslutning",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1063",
+      "recordId": "CAEKENOJBOBMONDJJHKJPKPAOALBIAMO",
+      "label": "AR-1063",
+      "description": "Beställning av ny dator",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1064",
+      "recordId": "KLAHKNJPKEJEAPONONJDGPBEDBHIJKPA",
+      "label": "AR-1064",
+      "description": "Fel vid inloggning",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1065",
+      "recordId": "CHPBNAEPJCOKPGHMFBAPJJLCNAGFLANJ",
+      "label": "AR-1065",
+      "description": "Återställning av lösenord",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1066",
+      "recordId": "GIICIOEFCMJFHFMCEDAMGPPJAMMFEIAC",
+      "label": "AR-1066",
+      "description": "Uppdatering av klient",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1067",
+      "recordId": "OJJAKJNFJBBPJOMHJJHKAELICPKDPAMB",
+      "label": "AR-1067",
+      "description": "Fel i integration",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1068",
+      "recordId": "FKNEIJBBPDJMNNLPEPLOAMEAGNLBKFLL",
+      "label": "AR-1068",
+      "description": "Fråga om licens",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1069",
+      "recordId": "LICDIDDJOCEBLHPPBMNHJKGEKKOHJNEK",
+      "label": "AR-1069",
+      "description": "Ny gruppbehörighet",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1070",
+      "recordId": "HHFKENKKNMIDIHNECAGCAPHPKNDMNJGN",
+      "label": "AR-1070",
+      "description": "Problem med skrivare",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1071",
+      "recordId": "FDMDPKFMHEBOAOPNMIKDIBILOCFLHHKL",
+      "label": "AR-1071",
+      "description": "Avvikelse i rapport",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1072",
+      "recordId": "IIIJMEHEHMPFFGGPBIKKOAFLJDDIDLKE",
+      "label": "AR-1072",
+      "description": "Konfigurera e-post",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1073",
+      "recordId": "BGHEAEIMLJMJBIFBJCBCPHIOKHMDFPLM",
+      "label": "AR-1073",
+      "description": "Behörighet till ekonomisystem",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1074",
+      "recordId": "FILKHMLGDEHANMKPOGODOHDOGDOFMJCJ",
+      "label": "AR-1074",
+      "description": "Problem med VPN-anslutning",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1075",
+      "recordId": "GLPNFDDPNANPOCOKKJLGIJIKPBCDMPPA",
+      "label": "AR-1075",
+      "description": "Beställning av ny dator",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1076",
+      "recordId": "KKCPIALNGAJCIIJMGKPDFFFDELBNDGKO",
+      "label": "AR-1076",
+      "description": "Fel vid inloggning",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1077",
+      "recordId": "KNIPAJEIAEFCEIIAINJCJEJBLGMJJNDM",
+      "label": "AR-1077",
+      "description": "Återställning av lösenord",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1078",
+      "recordId": "BFCCGJDMJKCIBFHDJDCFJOJPMOCDCNHL",
+      "label": "AR-1078",
+      "description": "Uppdatering av klient",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1079",
+      "recordId": "AEJNHLHABPEFADAECGMPGOCIJGLAPKHP",
+      "label": "AR-1079",
+      "description": "Fel i integration",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1080",
+      "recordId": "JHMKHFIBKDNOFHBCOEFNMADKNNLHGEHI",
+      "label": "AR-1080",
+      "description": "Fråga om licens",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1081",
+      "recordId": "POGFEIICMLDELCPJNCMFBJBPMKDICLDH",
+      "label": "AR-1081",
+      "description": "Ny gruppbehörighet",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1082",
+      "recordId": "EOHNCEJNGBHGDPAMKMODPDPCOHOELAIA",
+      "label": "AR-1082",
+      "description": "Problem med skrivare",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1083",
+      "recordId": "INLLHKAKNKPKFLEIHAIFCOGMECDFPDFI",
+      "label": "AR-1083",
+      "description": "Avvikelse i rapport",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1084",
+      "recordId": "KIMHNODHNDFFEGFHGHLKEDNLIACHPAHF",
+      "label": "AR-1084",
+      "description": "Konfigurera e-post",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1085",
+      "recordId": "FDLAINPHOHHBGEDCLCICKKDLMJBIKEEM",
+      "label": "AR-1085",
+      "description": "Behörighet till ekonomisystem",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1086",
+      "recordId": "BIGNANBPKIAKOOLPFOEHODBFBHNBABDK",
+      "label": "AR-1086",
+      "description": "Problem med VPN-anslutning",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1087",
+      "recordId": "CBKGLNGJLLJDBAMJPOLKIFKCLLEHIEBK",
+      "label": "AR-1087",
+      "description": "Beställning av ny dator",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1088",
+      "recordId": "GLFOAJHMMCOPDHDDJOCCNKCKLOGNLMEB",
+      "label": "AR-1088",
+      "description": "Fel vid inloggning",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1089",
+      "recordId": "CHEPHMGOFHMJLPIHILBFEBJHCLDNJFAP",
+      "label": "AR-1089",
+      "description": "Återställning av lösenord",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1090",
+      "recordId": "KEKIOJFCGACGGGGHCFLEHCPMIKLHBOAA",
+      "label": "AR-1090",
+      "description": "Uppdatering av klient",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1091",
+      "recordId": "AKJPCJPEAFACGHMKHDANJNHGHANJKFAE",
+      "label": "AR-1091",
+      "description": "Fel i integration",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "N",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1092",
+      "recordId": "AIOPMAKDFHCPCJOPKIBMKADOKDJFFGHO",
+      "label": "AR-1092",
+      "description": "Fråga om licens",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "N",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1093",
+      "recordId": "COOMCNMGPGAACEPEJGDBKBKLKLFGMGNC",
+      "label": "AR-1093",
+      "description": "Ny gruppbehörighet",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "N",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1094",
+      "recordId": "IAAJGOBHNFEGGNIFODPPJKBPADPIIBLK",
+      "label": "AR-1094",
+      "description": "Problem med skrivare",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "N",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1095",
+      "recordId": "EKEKBIPDFEIIJFAMNGGELCHFAFKFJIHI",
+      "label": "AR-1095",
+      "description": "Avvikelse i rapport",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "N",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1096",
+      "recordId": "FACBFKKIFJMIGIICBHKJEDLKKGDHIJBD",
+      "label": "AR-1096",
+      "description": "Konfigurera e-post",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "N",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1097",
+      "recordId": "LGKMBGEJAIGEHEEKHKBFBABPDPDMDJEB",
+      "label": "AR-1097",
+      "description": "Behörighet till ekonomisystem",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "N",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1098",
+      "recordId": "MGEMHFNCJLPOGGOGDFPKCONOAPDFPPGF",
+      "label": "AR-1098",
+      "description": "Problem med VPN-anslutning",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "N",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1099",
+      "recordId": "EBLLODLNCDKGBFOMMHLNGGBDOCIHMCNA",
+      "label": "AR-1099",
+      "description": "Beställning av ny dator",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "N",
+      "category": "DemoCase"
+    },
+    {
+      "id": "AR-1100",
+      "recordId": "NOJIHFGCIJLPGNJMFEGFJMFPADEIDIPF",
+      "label": "AR-1100",
+      "description": "Fel vid inloggning",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "N",
+      "category": "DemoCase"
+    }
+  ],
+  "DemoPerson": [
+    {
+      "id": "PERSON-001",
+      "recordId": "NPBNEJBPGGPIIEEJCLGDHBLDGICEGINM",
+      "label": "Anna Lind",
+      "description": "Demoperson",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-002",
+      "recordId": "PMMDMOMBHPEMOLOPKNIGGLGHMPBMCCLN",
+      "label": "Erik Holm",
+      "description": "Demoperson",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-003",
+      "recordId": "JAFGMECPKILELDAEBCFILEFJFMMMIAMD",
+      "label": "Lisa Berg",
+      "description": "Demoperson",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-004",
+      "recordId": "EFJFDABBPILPKEDHOOKJOBCHOBABKFHI",
+      "label": "Johan Ek",
+      "description": "Demoperson",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-005",
+      "recordId": "FPAIKFLHDNOMOHEKEDKLLBDANBGCGMNC",
+      "label": "Sofia Nilsson",
+      "description": "Demoperson",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-006",
+      "recordId": "JLNPCCBEEMADEBKEFPHHIHMIAAAOAMBF",
+      "label": "David Lund",
+      "description": "Demoperson",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-007",
+      "recordId": "HJNGLOFLEEAJHDAACBFGEHAFCCNDOCMN",
+      "label": "Elin Larsson",
+      "description": "Demoperson",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-008",
+      "recordId": "LHKKPMAOAAGINMMDBHPILOOANMOCDGJI",
+      "label": "Markus Dahl",
+      "description": "Demoperson",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-009",
+      "recordId": "HLJBLLMNCGIAJLMJIMLDADOEAHEJBJBB",
+      "label": "Emma Norberg",
+      "description": "Demoperson",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-010",
+      "recordId": "FDABFPAMKEIOCKKPGAJDLLGOJMEBBBEH",
+      "label": "Karin Pettersson",
+      "description": "Demoperson",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-011",
+      "recordId": "OMODDIDLIDHICEABJOLBKDPNMDKFBKLL",
+      "label": "Martin Åström",
+      "description": "Demoperson",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-012",
+      "recordId": "PLACILAEEGNOGOKCKFNBPJKIEGBJMFFC",
+      "label": "Viktor Sjöberg",
+      "description": "Demoperson",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-013",
+      "recordId": "LBMJCBNHOLNHOJBCPPMILGLMEMOPJKLI",
+      "label": "Alex Lind",
+      "description": "Demoperson",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-014",
+      "recordId": "HJCBNLDFOKAEPBJNIPBINADPLKEAPCKI",
+      "label": "Sam Ek",
+      "description": "Demoperson",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-015",
+      "recordId": "HACLIJEBENHJINOOFPFOEFCJCDJMBPLG",
+      "label": "Robin Berg",
+      "description": "Demoperson",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-016",
+      "recordId": "EBCBPACGDKNFMLPCECAPLEECIMNPJIAH",
+      "label": "Kim Holm",
+      "description": "Demoperson",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-017",
+      "recordId": "LFFCFMIJOPGFAFOLDDMAKFCMHJEGLPML",
+      "label": "Maja Sand",
+      "description": "Demoperson",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-018",
+      "recordId": "NJHKHKKLNPGNBGHCIGAOELLFJFDLDMND",
+      "label": "Oskar Vik",
+      "description": "Demoperson",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-019",
+      "recordId": "EGDGDPMBLHNOEACFPLGKEOJDNLJIJHGF",
+      "label": "Sara Nyström",
+      "description": "Demoperson",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    },
+    {
+      "id": "PERSON-020",
+      "recordId": "IBJLJLEOEEMFPBGCHOKJKPFOFOGNOGNK",
+      "label": "Nils Sjö",
+      "description": "Demoperson",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoPerson"
+    }
+  ],
+  "DemoTask": [
+    {
+      "id": "TASK-001",
+      "recordId": "OABLOGLLNJOJPBAPJHLNFNFEBCOAMGLL",
+      "label": "Granska dokumentation 1",
+      "description": "Granska dokumentation",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-002",
+      "recordId": "GDJINBCKFBGEPBPGEPGEECKBEANMNMOC",
+      "label": "Följ upp leverans 2",
+      "description": "Följ upp leverans",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-003",
+      "recordId": "MMDIKJKMDEHMGCLKNDJHCPCMJBCEAOPI",
+      "label": "Verifiera integration 3",
+      "description": "Verifiera integration",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-004",
+      "recordId": "LAIMDHJBPDACLHPHDCCCFGELFJJNKEHD",
+      "label": "Uppdatera testfall 4",
+      "description": "Uppdatera testfall",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-005",
+      "recordId": "HIKCJJFACCBDFEHCDNPMGAMEJJCFELNE",
+      "label": "Kontrollera loggar 5",
+      "description": "Kontrollera loggar",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-006",
+      "recordId": "DNFGLDMMCCJGKDKBGHPABEFPHCPDGAKN",
+      "label": "Genomför kodgranskning 6",
+      "description": "Genomför kodgranskning",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-007",
+      "recordId": "BLBHPJLMPNEIEKMMFOJGPJHBFKDBDILN",
+      "label": "Planera test 7",
+      "description": "Planera test",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-008",
+      "recordId": "ONMFJADHDNHMMOGBGPHLFKDAFDIMBJPM",
+      "label": "Följ upp incident 8",
+      "description": "Följ upp incident",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-009",
+      "recordId": "MCFLFFCFLDALMNCCALHNIEHIMKEGMOLC",
+      "label": "Granska dokumentation 9",
+      "description": "Granska dokumentation",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-010",
+      "recordId": "GMCFFEBNGHLAFCCHKFOKMMJGPFOKNFFJ",
+      "label": "Följ upp leverans 10",
+      "description": "Följ upp leverans",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-011",
+      "recordId": "EKIMPJJLLJMDHPNMLGEICANJOMLOGINA",
+      "label": "Verifiera integration 11",
+      "description": "Verifiera integration",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-012",
+      "recordId": "MNDINMLHDHBMBLHMGJODMKFOLLJCPAHM",
+      "label": "Uppdatera testfall 12",
+      "description": "Uppdatera testfall",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-013",
+      "recordId": "ILKGFFGOKFGOAFFBLIPNBEGADFLPNPJA",
+      "label": "Kontrollera loggar 13",
+      "description": "Kontrollera loggar",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-014",
+      "recordId": "JBLBIICOENNPOEOPMPFMPBCCBCOBNGAM",
+      "label": "Genomför kodgranskning 14",
+      "description": "Genomför kodgranskning",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-015",
+      "recordId": "MLCLKEEFLFGAEOANOABBHNMGDBACAOBO",
+      "label": "Planera test 15",
+      "description": "Planera test",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-016",
+      "recordId": "NFMBJPLBHDILDABHIFLBGIONADGLMOML",
+      "label": "Följ upp incident 16",
+      "description": "Följ upp incident",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-017",
+      "recordId": "AFNBBHJEFNPDMJECFFGCBKFKAJHMAGIG",
+      "label": "Granska dokumentation 17",
+      "description": "Granska dokumentation",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-018",
+      "recordId": "MDACABEHDOOFHONELJOHLFBHOJFNBIII",
+      "label": "Följ upp leverans 18",
+      "description": "Följ upp leverans",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-019",
+      "recordId": "PLMAHOBGPIDNHCBCFKLABFBFGJECNEEN",
+      "label": "Verifiera integration 19",
+      "description": "Verifiera integration",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-020",
+      "recordId": "NJMACGEIOLLLOJKBLJIMPBDLPCEEHEGK",
+      "label": "Uppdatera testfall 20",
+      "description": "Uppdatera testfall",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-021",
+      "recordId": "JKDILHBBAJIMKGOBALMBAENPIBPGDPHA",
+      "label": "Kontrollera loggar 21",
+      "description": "Kontrollera loggar",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-022",
+      "recordId": "CMMOOGJLMDDKMAIMNEBEGIMILCOPONEE",
+      "label": "Genomför kodgranskning 22",
+      "description": "Genomför kodgranskning",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-023",
+      "recordId": "KPNKKPLFPPIIGAPKFOKKJHFCCOEOFLAA",
+      "label": "Planera test 23",
+      "description": "Planera test",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-024",
+      "recordId": "DGOIFCCIEMFDMGFLKKAOHLCEDKBIKPJO",
+      "label": "Följ upp incident 24",
+      "description": "Följ upp incident",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-025",
+      "recordId": "CKAAPBENNHFJAGOIAHNEKNAPLNJPNJNE",
+      "label": "Granska dokumentation 25",
+      "description": "Granska dokumentation",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-026",
+      "recordId": "JEBGNCLBEFHNDIGKLLAEGHHLMCOBOPCC",
+      "label": "Följ upp leverans 26",
+      "description": "Följ upp leverans",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-027",
+      "recordId": "PALHPPNNOKAMDKNJEHLOLBAMJKBEJEAA",
+      "label": "Verifiera integration 27",
+      "description": "Verifiera integration",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-028",
+      "recordId": "FKJHHGJKACDJEGKKDPMBNOKJFACPFIAG",
+      "label": "Uppdatera testfall 28",
+      "description": "Uppdatera testfall",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-029",
+      "recordId": "OKLFJPMGNKBIKEHJNBJPGPPFOPPJBGKO",
+      "label": "Kontrollera loggar 29",
+      "description": "Kontrollera loggar",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-030",
+      "recordId": "HDPMGCFECHDHAOBDLNAHMFFMOBNEFPKF",
+      "label": "Genomför kodgranskning 30",
+      "description": "Genomför kodgranskning",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-031",
+      "recordId": "JINAPFIJFJAGCEJPFIDDFEGAPCLNPCHM",
+      "label": "Planera test 31",
+      "description": "Planera test",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-032",
+      "recordId": "HLFCMLNEOPEICHJJNEMOFKGHHHOAJMAN",
+      "label": "Följ upp incident 32",
+      "description": "Följ upp incident",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-033",
+      "recordId": "CMDNLLKPEGCHNBMGHHGLDKOHNNLMEAAP",
+      "label": "Granska dokumentation 33",
+      "description": "Granska dokumentation",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-034",
+      "recordId": "PNONEFGJJCGDKPIEKGCJDKBJENBLFKBJ",
+      "label": "Följ upp leverans 34",
+      "description": "Följ upp leverans",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-035",
+      "recordId": "OINNEOKIJEGDMMAIPFHBJJPAACNOPNBB",
+      "label": "Verifiera integration 35",
+      "description": "Verifiera integration",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-036",
+      "recordId": "MPMGACAEHKPCAIEPFDDFCIIPNMNHLNIH",
+      "label": "Uppdatera testfall 36",
+      "description": "Uppdatera testfall",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-037",
+      "recordId": "FAMIFKGPEPHAFAFABPJHGOENNMMLMNKL",
+      "label": "Kontrollera loggar 37",
+      "description": "Kontrollera loggar",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "N",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-038",
+      "recordId": "NNJJEEFCFDNGNMNINKGHFENNIEPNNNCB",
+      "label": "Genomför kodgranskning 38",
+      "description": "Genomför kodgranskning",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "N",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-039",
+      "recordId": "MFFIJBCPHJHCBNMBDHIPGBCABIDIMBNJ",
+      "label": "Planera test 39",
+      "description": "Planera test",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "N",
+      "category": "DemoTask"
+    },
+    {
+      "id": "TASK-040",
+      "recordId": "DLLNDIAPFCNIAHMAHDLPHCHEBIBPPFAL",
+      "label": "Följ upp incident 40",
+      "description": "Följ upp incident",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "N",
+      "category": "DemoTask"
+    }
+  ],
+  "DemoPrize": [
+    {
+      "id": "PRIZE-001",
+      "recordId": "HFGNEEEHOHANJOFCJOPIDPOEPKBEDDFK",
+      "label": "Fika",
+      "description": "Demoval – ingen faktisk vinst",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoPrize"
+    },
+    {
+      "id": "PRIZE-002",
+      "recordId": "BMFOHOALDFDCKBCPOJIBFGIMOMDDBPMP",
+      "label": "Välj musik",
+      "description": "Demoval – ingen faktisk vinst",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoPrize"
+    },
+    {
+      "id": "PRIZE-003",
+      "recordId": "MCNMMKHOOFIPEMDHCMHDHFKNCDJIAKJD",
+      "label": "Extra rast",
+      "description": "Demoval – ingen faktisk vinst",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoPrize"
+    },
+    {
+      "id": "PRIZE-004",
+      "recordId": "HAGGPDFIJOPLPGPFACAAEPPCMPJLEBIA",
+      "label": "Klistermärke",
+      "description": "Demoval – ingen faktisk vinst",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoPrize"
+    },
+    {
+      "id": "PRIZE-005",
+      "recordId": "KODBKPJCHMNHPCKNPNGHMFNNGAEHBFFC",
+      "label": "Välj nästa aktivitet",
+      "description": "Demoval – ingen faktisk vinst",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoPrize"
+    },
+    {
+      "id": "PRIZE-006",
+      "recordId": "BHIKKEGPDEGBBOPPBAPEGBHJJAOHJEDP",
+      "label": "Choklad",
+      "description": "Demoval – ingen faktisk vinst",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoPrize"
+    },
+    {
+      "id": "PRIZE-007",
+      "recordId": "NJCILBIEBINFEICGCHIIPHKDMPGGNNKP",
+      "label": "Frukt",
+      "description": "Demoval – ingen faktisk vinst",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoPrize"
+    },
+    {
+      "id": "PRIZE-008",
+      "recordId": "OMAKKGLELNJJFOEFJDMHEOAGFDPDAHCF",
+      "label": "Kaffe",
+      "description": "Demoval – ingen faktisk vinst",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoPrize"
+    },
+    {
+      "id": "PRIZE-009",
+      "recordId": "DJHBFNAEOINMGLGFKDEEKDIEONGKJMBD",
+      "label": "Te",
+      "description": "Demoval – ingen faktisk vinst",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoPrize"
+    },
+    {
+      "id": "PRIZE-010",
+      "recordId": "ABHPLAKGOFBCGMGIGBBELLAFNFMMBDOI",
+      "label": "High five",
+      "description": "Demoval – ingen faktisk vinst",
+      "priority": 1,
+      "weight": 5,
+      "enabled": "Y",
+      "category": "DemoPrize"
+    },
+    {
+      "id": "PRIZE-011",
+      "recordId": "DOFDKDLCJGOFJBEIGENJIHGBAKEPFIFG",
+      "label": "Ny chans",
+      "description": "Demoval – ingen faktisk vinst",
+      "priority": 2,
+      "weight": 2,
+      "enabled": "Y",
+      "category": "DemoPrize"
+    },
+    {
+      "id": "PRIZE-012",
+      "recordId": "PMNDGCMJJNKJPCFDJJNKBKDBMPIFKGEK",
+      "label": "Överraskning",
+      "description": "Demoval – ingen faktisk vinst",
+      "priority": 3,
+      "weight": 1,
+      "enabled": "Y",
+      "category": "DemoPrize"
+    }
+  ]
+}

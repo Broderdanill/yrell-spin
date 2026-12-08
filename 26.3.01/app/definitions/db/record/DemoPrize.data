@@ -1,0 +1,96 @@
+begin schema data
+   name           : com.yrell.spin:DemoPrize
+   data-mapping   : <?xml version="1.0" encoding="utf-8"?><arDocMapping xmlns="urn:remedy:schemas:ars" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version=
+   data-mapping   : "1.0">    <element name="entryList">        <formMapping>            <form foreignKeyId="1" formName="com.yrell.spin:DemoPrize" mapType="embed
+   data-mapping   : ded" primaryKeyId="1"/>            <element name="entryItem">                <element dataType="string" name="f1_Display_ID">                 
+   data-mapping   :    <fieldMapping arFieldId="1"/>                </element>                <element dataType="string" name="f2_Created_By">                    
+   data-mapping   : <fieldMapping arFieldId="2"/>                </element>                <element dataType="dateTime" name="f3_Created_Date">                   
+   data-mapping   :  <fieldMapping arFieldId="3"/>                </element>                <element dataType="string" name="f4_Assignee">                    <fie
+   data-mapping   : ldMapping arFieldId="4"/>                </element>                <element dataType="string" name="f5_Modified_By">                    <field
+   data-mapping   : Mapping arFieldId="5"/>                </element>                <element dataType="dateTime" name="f6_Modified_Date">                    <fie
+   data-mapping   : ldMapping arFieldId="6"/>                </element>                <element dataType="string" name="f7_Status">                    <fieldMappi
+   data-mapping   : ng arFieldId="7"/>                </element>                <element dataType="string" name="f8_Description">                    <fieldMapping
+   data-mapping   :  arFieldId="8"/>                </element>                <element dataType="string" name="f16_Notifier_Listening">                    <fieldM
+   data-mapping   : apping arFieldId="16"/>                </element>                <element dataType="string" name="f379__ID">                    <fieldMapping 
+   data-mapping   : arFieldId="379"/>                </element>                <element dataType="string" name="f536870_13_Selection_ID">                    <fiel
+   data-mapping   : dMapping arFieldId="536870913"/>                </element>                <element dataType="string" name="f536870_14_Label">                 
+   data-mapping   :    <fieldMapping arFieldId="536870914"/>                </element>                <element dataType="string" name="f536870_15_Category">      
+   data-mapping   :               <fieldMapping arFieldId="536870915"/>                </element>                <element dataType="string" name="f536870_16_Priori
+   data-mapping   : ty">                    <fieldMapping arFieldId="536870916"/>                </element>                <element dataType="string" name="f53687
+   data-mapping   : 0_17_Details">                    <fieldMapping arFieldId="536870917"/>                </element>                <element dataType="int" name=
+   data-mapping   : "f536870_18_Weight">                    <fieldMapping arFieldId="536870918"/>                </element>                <element dataType="stri
+   data-mapping   : ng" name="f536870_19_Enabled">                    <fieldMapping arFieldId="536870919"/>                </element>            </element>      
+   data-mapping   :   </formMapping>    </element></arDocMapping>
+   data           : <?xml version="1.0" encoding="utf-8"?><entryList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchem
+   data           : a"><entryItem><f1_Display_ID>000000000000001</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T00:00:00+00:00</f3_Cre
+   data           : ated_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T00:00:00+00:00</f6_Modified_Date><f7_St
+   data           : atus>New</f7_Status><f8_Description>Demoval – ingen faktisk vinst</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><
+   data           : f379__ID>HFGNEEEHOHANJOFCJOPIDPOEPKBEDDFK</f379__ID><f536870_13_Selection_ID>PRIZE-001</f536870_13_Selection_ID><f536870_14_Label>Fika</f536870_1
+   data           : 4_Label><f536870_15_Category>DemoPrize</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Demoval – ingen fakti
+   data           : sk vinst</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display
+   data           : _ID>000000000000002</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T01:00:00+00:00</f3_Created_Date><f4_Assignee xs
+   data           : i:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T01:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_D
+   data           : escription>Demoval – ingen faktisk vinst</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>BMFOHOALDFDCKBCP
+   data           : OJIBFGIMOMDDBPMP</f379__ID><f536870_13_Selection_ID>PRIZE-002</f536870_13_Selection_ID><f536870_14_Label>Välj musik</f536870_14_Label><f536870_15
+   data           : _Category>DemoPrize</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Demoval – ingen faktisk vinst</f536870_1
+   data           : 7_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000003
+   data           : </f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T02:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_
+   data           : Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T02:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoval 
+   data           : – ingen faktisk vinst</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>MCNMMKHOOFIPEMDHCMHDHFKNCDJIAKJD</f
+   data           : 379__ID><f536870_13_Selection_ID>PRIZE-003</f536870_13_Selection_ID><f536870_14_Label>Extra rast</f536870_14_Label><f536870_15_Category>DemoPrize
+   data           : </f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Demoval – ingen faktisk vinst</f536870_17_Details><f536870_
+   data           : 18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000004</f1_Display_ID><f2
+   data           : _Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T03:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f
+   data           : 5_Modified_By><f6_Modified_Date>2026-11-01T03:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoval – ingen faktisk vin
+   data           : st</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>HAGGPDFIJOPLPGPFACAAEPPCMPJLEBIA</f379__ID><f536870_13
+   data           : _Selection_ID>PRIZE-004</f536870_13_Selection_ID><f536870_14_Label>Klistermärke</f536870_14_Label><f536870_15_Category>DemoPrize</f536870_15_Cate
+   data           : gory><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Demoval – ingen faktisk vinst</f536870_17_Details><f536870_18_Weight>5</f536
+   data           : 870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000005</f1_Display_ID><f2_Created_By>Demo<
+   data           : /f2_Created_By><f3_Created_Date>2026-11-01T04:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6
+   data           : _Modified_Date>2026-11-01T04:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoval – ingen faktisk vinst</f8_Descriptio
+   data           : n><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>KODBKPJCHMNHPCKNPNGHMFNNGAEHBFFC</f379__ID><f536870_13_Selection_ID>PRI
+   data           : ZE-005</f536870_13_Selection_ID><f536870_14_Label>Välj nästa aktivitet</f536870_14_Label><f536870_15_Category>DemoPrize</f536870_15_Category><f53
+   data           : 6870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Demoval – ingen faktisk vinst</f536870_17_Details><f536870_18_Weight>2</f536870_18_We
+   data           : ight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000006</f1_Display_ID><f2_Created_By>Demo</f2_Creat
+   data           : ed_By><f3_Created_Date>2026-11-01T05:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified
+   data           : _Date>2026-11-01T05:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoval – ingen faktisk vinst</f8_Description><f16_No
+   data           : tifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>BHIKKEGPDEGBBOPPBAPEGBHJJAOHJEDP</f379__ID><f536870_13_Selection_ID>PRIZE-006</f
+   data           : 536870_13_Selection_ID><f536870_14_Label>Choklad</f536870_14_Label><f536870_15_Category>DemoPrize</f536870_15_Category><f536870_16_Priority>3</f5
+   data           : 36870_16_Priority><f536870_17_Details>Demoval – ingen faktisk vinst</f536870_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabl
+   data           : ed>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000007</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date
+   data           : >2026-11-01T06:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T06:00
+   data           : :00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoval – ingen faktisk vinst</f8_Description><f16_Notifier_Listening>Not L
+   data           : istening</f16_Notifier_Listening><f379__ID>NJCILBIEBINFEICGCHIIPHKDMPGGNNKP</f379__ID><f536870_13_Selection_ID>PRIZE-007</f536870_13_Selection_ID
+   data           : ><f536870_14_Label>Frukt</f536870_14_Label><f536870_15_Category>DemoPrize</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f5368
+   data           : 70_17_Details>Demoval – ingen faktisk vinst</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled
+   data           : ></entryItem><entryItem><f1_Display_ID>000000000000008</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T07:00:00+00:
+   data           : 00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T07:00:00+00:00</f6_Modified_D
+   data           : ate><f7_Status>New</f7_Status><f8_Description>Demoval – ingen faktisk vinst</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_L
+   data           : istening><f379__ID>OMAKKGLELNJJFOEFJDMHEOAGFDPDAHCF</f379__ID><f536870_13_Selection_ID>PRIZE-008</f536870_13_Selection_ID><f536870_14_Label>Kaffe
+   data           : </f536870_14_Label><f536870_15_Category>DemoPrize</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Demoval – 
+   data           : ingen faktisk vinst</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem>
+   data           : <f1_Display_ID>000000000000009</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T08:00:00+00:00</f3_Created_Date><f4_
+   data           : Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T08:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_S
+   data           : tatus><f8_Description>Demoval – ingen faktisk vinst</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>DJHBF
+   data           : NAEOINMGLGFKDEEKDIEONGKJMBD</f379__ID><f536870_13_Selection_ID>PRIZE-009</f536870_13_Selection_ID><f536870_14_Label>Te</f536870_14_Label><f536870
+   data           : _15_Category>DemoPrize</f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Demoval – ingen faktisk vinst</f53687
+   data           : 0_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000
+   data           : 010</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T09:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><
+   data           : f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T09:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demov
+   data           : al – ingen faktisk vinst</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>ABHPLAKGOFBCGMGIGBBELLAFNFMMBDOI
+   data           : </f379__ID><f536870_13_Selection_ID>PRIZE-010</f536870_13_Selection_ID><f536870_14_Label>High five</f536870_14_Label><f536870_15_Category>DemoPri
+   data           : ze</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Demoval – ingen faktisk vinst</f536870_17_Details><f53687
+   data           : 0_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000011</f1_Display_ID><
+   data           : f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T10:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo<
+   data           : /f5_Modified_By><f6_Modified_Date>2026-11-01T10:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoval – ingen faktisk v
+   data           : inst</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>DOFDKDLCJGOFJBEIGENJIHGBAKEPFIFG</f379__ID><f536870_
+   data           : 13_Selection_ID>PRIZE-011</f536870_13_Selection_ID><f536870_14_Label>Ny chans</f536870_14_Label><f536870_15_Category>DemoPrize</f536870_15_Catego
+   data           : ry><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Demoval – ingen faktisk vinst</f536870_17_Details><f536870_18_Weight>2</f53687
+   data           : 0_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000012</f1_Display_ID><f2_Created_By>Demo</f
+   data           : 2_Created_By><f3_Created_Date>2026-11-01T11:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_M
+   data           : odified_Date>2026-11-01T11:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoval – ingen faktisk vinst</f8_Description>
+   data           : <f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>PMNDGCMJJNKJPCFDJJNKBKDBMPIFKGEK</f379__ID><f536870_13_Selection_ID>PRIZE
+   data           : -012</f536870_13_Selection_ID><f536870_14_Label>Överraskning</f536870_14_Label><f536870_15_Category>DemoPrize</f536870_15_Category><f536870_16_Pr
+   data           : iority>3</f536870_16_Priority><f536870_17_Details>Demoval – ingen faktisk vinst</f536870_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536
+   data           : 870_19_Enabled>Y</f536870_19_Enabled></entryItem></entryList>
+end

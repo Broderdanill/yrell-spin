@@ -1,0 +1,321 @@
+begin view definition
+   name           : com.yrell.spin:BMC Modern Shell
+   definition     : {
+   definition     :   "version": null,
+   definition     :   "lastUpdateTime": 1793710000000,
+   definition     :   "lastChangedBy": "ARSERVER",
+   definition     :   "owner": "com.yrell",
+   definition     :   "name": "com.yrell.spin:BMC Modern Shell",
+   definition     :   "tags": null,
+   definition     :   "description": "Yrell Spin demo shell",
+   definition     :   "overlayGroupId": "1",
+   definition     :   "scope": "BUNDLE",
+   definition     :   "internal": false,
+   definition     :   "guid": "034a9730-a18e-5761-a90a-c65787bddc4a",
+   definition     :   "layout": "{\"outlets\":[{\"name\":\"DEFAULT\",\"columns\":[{\"children\":[\"2355ce0d-bbee-51f0-ac27-4bbc56805ba0\"]}]}]}",
+   definition     :   "inputParams": [],
+   definition     :   "outputParams": [],
+   definition     :   "componentDefinitions": [
+   definition     :     {
+   definition     :       "resourceType": "com.bmc.arsys.rx.services.view.domain.ContainerViewComponentDefinition",
+   definition     :       "lastUpdateTime": 1793354213487,
+   definition     :       "lastChangedBy": "ARSERVER",
+   definition     :       "owner": "com.yrell",
+   definition     :       "name": "2355ce0d-bbee-51f0-ac27-4bbc56805ba0",
+   definition     :       "tags": null,
+   definition     :       "description": null,
+   definition     :       "overlayGroupId": "1",
+   definition     :       "internal": false,
+   definition     :       "guid": "2355ce0d-bbee-51f0-ac27-4bbc56805ba0",
+   definition     :       "type": "rx-shell",
+   definition     :       "propertiesByName": {
+   definition     :         "allowAppSwitching": "true",
+   definition     :         "globalSearchCustomSearchState": null,
+   definition     :         "globalSearchDisabled": "true",
+   definition     :         "globalSearchUseDefault": "true",
+   definition     :         "globalSearchRecords": "[]"
+   definition     :       },
+   definition     :       "permissions": [
+   definition     :         {
+   definition     :           "ownerId": {
+   definition     :             "value": 0,
+   definition     :             "type": "GROUP",
+   definition     :             "name": "Public"
+   definition     :           },
+   definition     :           "type": "VISIBLE"
+   definition     :         }
+   definition     :       ],
+   definition     :       "layout": "{\"outlets\":[{\"name\":\"DEFAULT\",\"columns\":[{\"children\":[\"f12935fd-25f5-525b-a26d-f13dd33e85f3\",\"2d0b1221-b59f-54d0-9adc-4454fbb4e4b2\",\"bfc6d1bc-df7c-5dc3-8da9-b3921984a5a5\",\"2acf7b16-b553-5732-896e-a293412e6ddb\",\"be605676-dd63-5ab6-9118-aaef825d1993\",\"49fab0d3-7829-589f-8975-359cb389a50c\",\"74bc39ac-b7cf-5fad-8f01-6c30a14b89c2\",\"9b96c081-d70b-519c-8176-4b1df37dd948\"]}]}]}",
+   definition     :       "componentDefinitions": [
+   definition     :         {
+   definition     :           "resourceType": "com.bmc.arsys.rx.services.view.domain.ViewComponentDefinition",
+   definition     :           "lastUpdateTime": 1793710000000,
+   definition     :           "lastChangedBy": "ARSERVER",
+   definition     :           "owner": "com.yrell",
+   definition     :           "name": "f12935fd-25f5-525b-a26d-f13dd33e85f3",
+   definition     :           "tags": null,
+   definition     :           "description": null,
+   definition     :           "overlayGroupId": "1",
+   definition     :           "internal": false,
+   definition     :           "guid": "f12935fd-25f5-525b-a26d-f13dd33e85f3",
+   definition     :           "type": "rx-shell-menu-item",
+   definition     :           "propertiesByName": {
+   definition     :             "menuItemIcon": null,
+   definition     :             "hidden": "false",
+   definition     :             "menuItemName": "Ärendekö",
+   definition     :             "viewDefinitionName": "d83d108c-d60a-549d-b0bb-9fbb32907083",
+   definition     :             "styles": null,
+   definition     :             "actionName": "rxShellNavigateToViewAction"
+   definition     :           },
+   definition     :           "permissions": [
+   definition     :             {
+   definition     :               "ownerId": {
+   definition     :                 "value": 0,
+   definition     :                 "type": "GROUP",
+   definition     :                 "name": "Public"
+   definition     :               },
+   definition     :               "type": "VISIBLE"
+   definition     :             }
+   definition     :           ]
+   definition     :         },
+   definition     :         {
+   definition     :           "resourceType": "com.bmc.arsys.rx.services.view.domain.ViewComponentDefinition",
+   definition     :           "lastUpdateTime": 1793710000000,
+   definition     :           "lastChangedBy": "ARSERVER",
+   definition     :           "owner": "com.yrell",
+   definition     :           "name": "2d0b1221-b59f-54d0-9adc-4454fbb4e4b2",
+   definition     :           "tags": null,
+   definition     :           "description": null,
+   definition     :           "overlayGroupId": "1",
+   definition     :           "internal": false,
+   definition     :           "guid": "2d0b1221-b59f-54d0-9adc-4454fbb4e4b2",
+   definition     :           "type": "rx-shell-menu-item",
+   definition     :           "propertiesByName": {
+   definition     :             "menuItemIcon": null,
+   definition     :             "hidden": "false",
+   definition     :             "menuItemName": "Först i kön",
+   definition     :             "viewDefinitionName": "d1445897-f332-562e-9c70-b4c1340c9415",
+   definition     :             "styles": null,
+   definition     :             "actionName": "rxShellNavigateToViewAction"
+   definition     :           },
+   definition     :           "permissions": [
+   definition     :             {
+   definition     :               "ownerId": {
+   definition     :                 "value": 0,
+   definition     :                 "type": "GROUP",
+   definition     :                 "name": "Public"
+   definition     :               },
+   definition     :               "type": "VISIBLE"
+   definition     :             }
+   definition     :           ]
+   definition     :         },
+   definition     :         {
+   definition     :           "resourceType": "com.bmc.arsys.rx.services.view.domain.ViewComponentDefinition",
+   definition     :           "lastUpdateTime": 1793710000000,
+   definition     :           "lastChangedBy": "ARSERVER",
+   definition     :           "owner": "com.yrell",
+   definition     :           "name": "bfc6d1bc-df7c-5dc3-8da9-b3921984a5a5",
+   definition     :           "tags": null,
+   definition     :           "description": null,
+   definition     :           "overlayGroupId": "1",
+   definition     :           "internal": false,
+   definition     :           "guid": "bfc6d1bc-df7c-5dc3-8da9-b3921984a5a5",
+   definition     :           "type": "rx-shell-menu-item",
+   definition     :           "propertiesByName": {
+   definition     :             "menuItemIcon": null,
+   definition     :             "hidden": "false",
+   definition     :             "menuItemName": "Topp tio",
+   definition     :             "viewDefinitionName": "b6411f6a-aa36-5e84-892e-8212fbef4306",
+   definition     :             "styles": null,
+   definition     :             "actionName": "rxShellNavigateToViewAction"
+   definition     :           },
+   definition     :           "permissions": [
+   definition     :             {
+   definition     :               "ownerId": {
+   definition     :                 "value": 0,
+   definition     :                 "type": "GROUP",
+   definition     :                 "name": "Public"
+   definition     :               },
+   definition     :               "type": "VISIBLE"
+   definition     :             }
+   definition     :           ]
+   definition     :         },
+   definition     :         {
+   definition     :           "resourceType": "com.bmc.arsys.rx.services.view.domain.ViewComponentDefinition",
+   definition     :           "lastUpdateTime": 1793710000000,
+   definition     :           "lastChangedBy": "ARSERVER",
+   definition     :           "owner": "com.yrell",
+   definition     :           "name": "2acf7b16-b553-5732-896e-a293412e6ddb",
+   definition     :           "tags": null,
+   definition     :           "description": null,
+   definition     :           "overlayGroupId": "1",
+   definition     :           "internal": false,
+   definition     :           "guid": "2acf7b16-b553-5732-896e-a293412e6ddb",
+   definition     :           "type": "rx-shell-menu-item",
+   definition     :           "propertiesByName": {
+   definition     :             "menuItemIcon": null,
+   definition     :             "hidden": "false",
+   definition     :             "menuItemName": "Välj person",
+   definition     :             "viewDefinitionName": "27de7923-8990-51f9-8014-ac06bc9d4174",
+   definition     :             "styles": null,
+   definition     :             "actionName": "rxShellNavigateToViewAction"
+   definition     :           },
+   definition     :           "permissions": [
+   definition     :             {
+   definition     :               "ownerId": {
+   definition     :                 "value": 0,
+   definition     :                 "type": "GROUP",
+   definition     :                 "name": "Public"
+   definition     :               },
+   definition     :               "type": "VISIBLE"
+   definition     :             }
+   definition     :           ]
+   definition     :         },
+   definition     :         {
+   definition     :           "resourceType": "com.bmc.arsys.rx.services.view.domain.ViewComponentDefinition",
+   definition     :           "lastUpdateTime": 1793710000000,
+   definition     :           "lastChangedBy": "ARSERVER",
+   definition     :           "owner": "com.yrell",
+   definition     :           "name": "be605676-dd63-5ab6-9118-aaef825d1993",
+   definition     :           "tags": null,
+   definition     :           "description": null,
+   definition     :           "overlayGroupId": "1",
+   definition     :           "internal": false,
+   definition     :           "guid": "be605676-dd63-5ab6-9118-aaef825d1993",
+   definition     :           "type": "rx-shell-menu-item",
+   definition     :           "propertiesByName": {
+   definition     :             "menuItemIcon": null,
+   definition     :             "hidden": "false",
+   definition     :             "menuItemName": "Arbetsuppgifter",
+   definition     :             "viewDefinitionName": "593f9370-fefb-5797-89de-f7d7d53fb327",
+   definition     :             "styles": null,
+   definition     :             "actionName": "rxShellNavigateToViewAction"
+   definition     :           },
+   definition     :           "permissions": [
+   definition     :             {
+   definition     :               "ownerId": {
+   definition     :                 "value": 0,
+   definition     :                 "type": "GROUP",
+   definition     :                 "name": "Public"
+   definition     :               },
+   definition     :               "type": "VISIBLE"
+   definition     :             }
+   definition     :           ]
+   definition     :         },
+   definition     :         {
+   definition     :           "resourceType": "com.bmc.arsys.rx.services.view.domain.ViewComponentDefinition",
+   definition     :           "lastUpdateTime": 1793710000000,
+   definition     :           "lastChangedBy": "ARSERVER",
+   definition     :           "owner": "com.yrell",
+   definition     :           "name": "49fab0d3-7829-589f-8975-359cb389a50c",
+   definition     :           "tags": null,
+   definition     :           "description": null,
+   definition     :           "overlayGroupId": "1",
+   definition     :           "internal": false,
+   definition     :           "guid": "49fab0d3-7829-589f-8975-359cb389a50c",
+   definition     :           "type": "rx-shell-menu-item",
+   definition     :           "propertiesByName": {
+   definition     :             "menuItemIcon": null,
+   definition     :             "hidden": "false",
+   definition     :             "menuItemName": "Lyckohjul",
+   definition     :             "viewDefinitionName": "4214a195-23bc-5f33-92b1-9285013e1a4c",
+   definition     :             "styles": null,
+   definition     :             "actionName": "rxShellNavigateToViewAction"
+   definition     :           },
+   definition     :           "permissions": [
+   definition     :             {
+   definition     :               "ownerId": {
+   definition     :                 "value": 0,
+   definition     :                 "type": "GROUP",
+   definition     :                 "name": "Public"
+   definition     :               },
+   definition     :               "type": "VISIBLE"
+   definition     :             }
+   definition     :           ]
+   definition     :         },
+   definition     :         {
+   definition     :           "resourceType": "com.bmc.arsys.rx.services.view.domain.ViewComponentDefinition",
+   definition     :           "lastUpdateTime": 1793710000000,
+   definition     :           "lastChangedBy": "ARSERVER",
+   definition     :           "owner": "com.yrell",
+   definition     :           "name": "74bc39ac-b7cf-5fad-8f01-6c30a14b89c2",
+   definition     :           "tags": null,
+   definition     :           "description": null,
+   definition     :           "overlayGroupId": "1",
+   definition     :           "internal": false,
+   definition     :           "guid": "74bc39ac-b7cf-5fad-8f01-6c30a14b89c2",
+   definition     :           "type": "rx-shell-menu-item",
+   definition     :           "propertiesByName": {
+   definition     :             "menuItemIcon": null,
+   definition     :             "hidden": "false",
+   definition     :             "menuItemName": "Förutbestämt",
+   definition     :             "viewDefinitionName": "9c274006-3398-5632-9882-88e237a1f2f6",
+   definition     :             "styles": null,
+   definition     :             "actionName": "rxShellNavigateToViewAction"
+   definition     :           },
+   definition     :           "permissions": [
+   definition     :             {
+   definition     :               "ownerId": {
+   definition     :                 "value": 0,
+   definition     :                 "type": "GROUP",
+   definition     :                 "name": "Public"
+   definition     :               },
+   definition     :               "type": "VISIBLE"
+   definition     :             }
+   definition     :           ]
+   definition     :         },
+   definition     :         {
+   definition     :           "resourceType": "com.bmc.arsys.rx.services.view.domain.ViewComponentDefinition",
+   definition     :           "lastUpdateTime": 1793710000000,
+   definition     :           "lastChangedBy": "ARSERVER",
+   definition     :           "owner": "com.yrell",
+   definition     :           "name": "9b96c081-d70b-519c-8176-4b1df37dd948",
+   definition     :           "tags": null,
+   definition     :           "description": null,
+   definition     :           "overlayGroupId": "1",
+   definition     :           "internal": false,
+   definition     :           "guid": "9b96c081-d70b-519c-8176-4b1df37dd948",
+   definition     :           "type": "rx-shell-menu-item",
+   definition     :           "propertiesByName": {
+   definition     :             "menuItemIcon": null,
+   definition     :             "hidden": "false",
+   definition     :             "menuItemName": "Statisk lista",
+   definition     :             "viewDefinitionName": "622553d7-d1aa-556f-8f4c-91cdab25e5de",
+   definition     :             "styles": null,
+   definition     :             "actionName": "rxShellNavigateToViewAction"
+   definition     :           },
+   definition     :           "permissions": [
+   definition     :             {
+   definition     :               "ownerId": {
+   definition     :                 "value": 0,
+   definition     :                 "type": "GROUP",
+   definition     :                 "name": "Public"
+   definition     :               },
+   definition     :               "type": "VISIBLE"
+   definition     :             }
+   definition     :           ]
+   definition     :         }
+   definition     :       ]
+   definition     :     }
+   definition     :   ],
+   definition     :   "permissions": [
+   definition     :     {
+   definition     :       "ownerId": {
+   definition     :         "value": 0,
+   definition     :         "type": "GROUP",
+   definition     :         "name": "Public"
+   definition     :       },
+   definition     :       "type": "VISIBLE"
+   definition     :     }
+   definition     :   ],
+   definition     :   "localizableStringsByComponentId": null,
+   definition     :   "overlayDescriptor": {
+   definition     :     "parentOverlayGroupId": null
+   definition     :   },
+   definition     :   "allowOverlay": false,
+   definition     :   "type": "SHELL",
+   definition     :   "styles": null,
+   definition     :   "targetViewDefinitionName": null,
+   definition     :   "targetExtensionContainerGuid": null
+   definition     : }
+end

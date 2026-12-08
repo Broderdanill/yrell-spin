@@ -1,0 +1,133 @@
+begin view definition
+   name           : com.yrell.spin:Spin Demo 05
+   definition     : {
+   definition     :   "version": null,
+   definition     :   "lastUpdateTime": 1793780000000,
+   definition     :   "lastChangedBy": "ARSERVER",
+   definition     :   "owner": "com.yrell",
+   definition     :   "name": "com.yrell.spin:Spin Demo 05",
+   definition     :   "tags": null,
+   definition     :   "description": "Arbetsuppgifter",
+   definition     :   "overlayGroupId": "1",
+   definition     :   "scope": "BUNDLE",
+   definition     :   "internal": false,
+   definition     :   "guid": "593f9370-fefb-5797-89de-f7d7d53fb327",
+   definition     :   "inputParams": [],
+   definition     :   "outputParams": [],
+   definition     :   "permissions": [
+   definition     :     {
+   definition     :       "ownerId": {
+   definition     :         "value": 0,
+   definition     :         "type": "GROUP",
+   definition     :         "name": "Public"
+   definition     :       },
+   definition     :       "type": "VISIBLE"
+   definition     :     }
+   definition     :   ],
+   definition     :   "localizableStringsByComponentId": null,
+   definition     :   "overlayDescriptor": {
+   definition     :     "parentOverlayGroupId": null
+   definition     :   },
+   definition     :   "allowOverlay": false,
+   definition     :   "type": "REGULAR",
+   definition     :   "styles": null,
+   definition     :   "targetViewDefinitionName": null,
+   definition     :   "targetExtensionContainerGuid": null,
+   definition     :   "componentDefinitions": [
+   definition     :     {
+   definition     :       "resourceType": "com.bmc.arsys.rx.services.view.domain.ContainerViewComponentDefinition",
+   definition     :       "lastUpdateTime": 1793358664036,
+   definition     :       "lastChangedBy": "ARSERVER",
+   definition     :       "owner": "com.yrell",
+   definition     :       "name": "f9f72c34-c233-52dd-a062-8996eb64302c",
+   definition     :       "tags": null,
+   definition     :       "description": null,
+   definition     :       "overlayGroupId": "1",
+   definition     :       "internal": false,
+   definition     :       "guid": "f9f72c34-c233-52dd-a062-8996eb64302c",
+   definition     :       "type": "rx-container",
+   definition     :       "propertiesByName": {
+   definition     :         "availableOnDevices": "[\"desktop\",\"tablet\",\"mobile\"]",
+   definition     :         "rowWrap": "md",
+   definition     :         "columnCount": "12",
+   definition     :         "hidden": "0",
+   definition     :         "collapsible": "false",
+   definition     :         "styles": ""
+   definition     :       },
+   definition     :       "permissions": [
+   definition     :         {
+   definition     :           "ownerId": {
+   definition     :             "value": 0,
+   definition     :             "type": "GROUP",
+   definition     :             "name": "Public"
+   definition     :           },
+   definition     :           "type": "VISIBLE"
+   definition     :         }
+   definition     :       ],
+   definition     :       "layout": "{\"outlets\":[{\"name\":\"DEFAULT\",\"columns\":[{\"children\":[\"43e9171d-b001-5574-9ecb-5ac3f9e05966\"]}]}]}",
+   definition     :       "componentDefinitions": [
+   definition     :         {
+   definition     :           "resourceType": "com.bmc.arsys.rx.services.view.domain.ContainerViewComponentDefinition",
+   definition     :           "lastUpdateTime": 1793358664036,
+   definition     :           "lastChangedBy": "ARSERVER",
+   definition     :           "owner": "com.yrell",
+   definition     :           "name": "Yrell Spin Wheel",
+   definition     :           "tags": null,
+   definition     :           "description": "Generiskt konfigurerbart urvalshjul",
+   definition     :           "overlayGroupId": "1",
+   definition     :           "internal": false,
+   definition     :           "guid": "43e9171d-b001-5574-9ecb-5ac3f9e05966",
+   definition     :           "type": "com-yrell-spin-wheel",
+   definition     :           "propertiesByName": {
+   definition     :             "name": "Dagens arbetsuppgift",
+   definition     :             "description": "Slump bland högsta prioritet.",
+   definition     :             "spinLabel": "SNURRA",
+   definition     :             "resultTitle": "Ditt nästa val!",
+   definition     :             "confirmLabel": "Bekräfta val",
+   definition     :             "launchLabel": "Öppna urvalshjulet",
+   definition     :             "presentation": "popup",
+   definition     :             "sourceRecord": "com.yrell.spin:DemoTask",
+   definition     :             "qualification": "'536870919' = \"Y\"",
+   definition     :             "idField": "536870913",
+   definition     :             "recordIdField": "379",
+   definition     :             "labelField": "536870914",
+   definition     :             "descriptionField": "536870917",
+   definition     :             "priorityField": "536870916",
+   definition     :             "weightField": "536870918",
+   definition     :             "sortBy": "3,379",
+   definition     :             "selectionMode": "priority",
+   definition     :             "topN": "10",
+   definition     :             "maxCandidates": "100",
+   definition     :             "maxSegments": "16",
+   definition     :             "theme": "Professional",
+   definition     :             "durationMs": "5000",
+   definition     :             "confetti": "true",
+   definition     :             "sound": "false",
+   definition     :             "allowRespin": "true",
+   definition     :             "autoConfirm": "false",
+   definition     :             "proportional": "true",
+   definition     :             "output01Field": "536870916",
+   definition     :             "output02Field": "536870915",
+   definition     :             "hidden": "0",
+   definition     :             "availableOnDevices": "[\"desktop\",\"tablet\",\"mobile\"]",
+   definition     :             "styles": ""
+   definition     :           },
+   definition     :           "permissions": [
+   definition     :             {
+   definition     :               "ownerId": {
+   definition     :                 "value": 0,
+   definition     :                 "type": "GROUP",
+   definition     :                 "name": "Public"
+   definition     :               },
+   definition     :               "type": "VISIBLE"
+   definition     :             }
+   definition     :           ],
+   definition     :           "layout": null,
+   definition     :           "componentDefinitions": []
+   definition     :         }
+   definition     :       ]
+   definition     :     }
+   definition     :   ],
+   definition     :   "layout": "{\"outlets\":[{\"name\":\"DEFAULT\",\"columns\":[{\"children\":[\"f9f72c34-c233-52dd-a062-8996eb64302c\"]}]}]}"
+   definition     : }
+end

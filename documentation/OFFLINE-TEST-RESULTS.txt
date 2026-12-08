@@ -1,0 +1,5 @@
+PASS 26.2.01: 172 seed rows, 4 record definitions, 8 scenarios, native shell and references
+PASS 26.3.01: 172 seed rows, 4 record definitions, 8 scenarios, native shell and references
+PASS: six modes, weighted distribution, deduplication, aggregate segments, stop angles and field extraction
+PASS: mock SDK pagination, combined qualification, delayed output, confirm, cancellation and auto-confirm
+Offline tests PASS (SDK shape stubs; no real SDK compilation or deployment)

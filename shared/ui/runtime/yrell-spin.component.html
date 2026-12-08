@@ -1,0 +1,30 @@
+<div *ngIf="!isHidden" class="ys-root">
+  <section *ngIf="cfg.presentation==='popup' && !open" class="ys-card ys-landing" [class.ys-dark]="dark"><div class="ys-brand"><span class="ys-mark">✳</span> Yrell Spin</div><div class="ys-landing-wheel" aria-hidden="true"><span>↻</span></div><div class="ys-title"><div class="ys-kicker">{{methodLabel}}</div><h2>{{cfg.name}}</h2><p>{{cfg.description}}</p></div><button class="ys-primary" type="button" (click)="launch()">{{cfg.launchLabel}} →</button></section>
+  <div *ngIf="showWheel" [class.ys-overlay]="cfg.presentation==='popup'" (keydown.escape)="cfg.presentation==='popup' && close()">
+    <section class="ys-card" [class.ys-dark]="dark" [attr.role]="cfg.presentation==='popup' ? 'dialog' : null" [attr.aria-label]="cfg.name">
+      <header class="ys-head"><div class="ys-brand"><span class="ys-mark">✳</span> Yrell Spin</div><div class="ys-tools"><button type="button" class="ys-icon" (click)="toggleSound()" [attr.aria-label]="muted?'Aktivera ljud':'Stäng av ljud'" [attr.aria-pressed]="!muted">{{muted?'♩ ×':'♫'}}</button><button type="button" *ngIf="cfg.presentation==='popup'" class="ys-icon" aria-label="Stäng" [disabled]="state==='spinning'" (click)="close()">×</button></div></header>
+      <div class="ys-title"><div class="ys-kicker">{{methodLabel}}</div><h2>{{cfg.name}}</h2><p>{{cfg.description}}</p><div class="ys-count" *ngIf="state==='ready'||state==='spinning'||state==='result'">{{candidates.length}} valbara · {{rows.length}} inlästa (max {{cfg.maxCandidates}})</div></div>
+      <div *ngIf="state==='loading'" class="ys-message" role="status">Hämtar alternativ …</div>
+      <div *ngIf="state==='error'" class="ys-message ys-error" role="alert">{{error}}<button type="button" class="ys-secondary" (click)="reload()">Försök igen</button></div>
+      <div *ngIf="state==='empty'" class="ys-message" role="status">Inga valbara poster just nu.<button type="button" class="ys-secondary" (click)="reload()">Uppdatera</button></div>
+      <div class="ys-stage" *ngIf="slices.length && state!=='error'" [class.ys-result-stage]="state==='result'">
+        <div class="ys-wheel">
+          <svg viewBox="0 0 420 420" aria-hidden="true"><circle cx="210" cy="210" r="200" fill="#203657"/><circle cx="210" cy="210" r="193" fill="#e6eefb"/>
+            <g class="ys-rotor" [style.transform]="'rotate('+rotation+'deg)'" [style.transition-duration.ms]="animationMs">
+              <g *ngFor="let s of slices;let i=index" [class.ys-dim]="state==='result' && i!==winning" [class.ys-winner]="state==='result' && i===winning"><path [attr.d]="wedge(s.start,s.end)" [attr.fill]="s.color" stroke="#fff" [attr.stroke-width]="state==='result' && i===winning?4:1.6"/><text *ngIf="s.end-s.start>=8" x="315" y="210" text-anchor="middle" dominant-baseline="central" [attr.transform]="labelTransform(s)" [attr.font-size]="fontSize(s)" font-weight="800" fill="#fff" stroke="#182941" stroke-width=".65" paint-order="stroke">{{label(s)}}</text></g>
+              <circle cx="210" cy="210" r="184" fill="#000" opacity=".035" pointer-events="none"/>
+            </g><circle cx="210" cy="210" r="188" stroke="#fff" stroke-width="2" fill="none" opacity=".55"/>
+          </svg>
+          <div class="ys-pointer" [class.ys-ticking]="state==='spinning'"></div>
+          <button type="button" class="ys-hub" [disabled]="state!=='ready'" (click)="spin()" [attr.aria-label]="cfg.spinLabel"><span class="ys-hub-icon">{{state==='result'?'✓':'↻'}}</span><span>{{state==='result'?'VALT':state==='spinning'?'SNURRAR':cfg.spinLabel}}</span></button>
+        </div>
+        <div class="ys-confetti" *ngIf="state==='result' && cfg.confetti==='true'" aria-hidden="true"><i *ngFor="let p of confettiPieces" [style.left.%]="p.left" [style.animation-delay.ms]="p.delay" [style.background]="p.color" [style.--turn]="p.turn+'deg'"></i></div>
+      </div>
+      <p *ngIf="hasAggregate" class="ys-note">Övriga segment samlar flera kandidater. Alla valbara poster ingår i urvalet.</p>
+      <p *ngIf="mode==='weighted' && cfg.proportional!=='true'" class="ys-note">Segmentens storlek motsvarar inte sannolikheten.</p>
+      <p *ngIf="!isRandom && candidates.length" class="ys-note">Resultatet styrs av urvalsregeln, inte av slumpen.</p>
+      <div *ngIf="state==='result' && selected" class="ys-result" role="status" aria-live="polite"><div class="ys-success">✓</div><div><div class="ys-kicker">{{cfg.resultTitle}}</div><h3>{{selected.label}}</h3><p *ngIf="selected.description">{{selected.description}}</p><small>ID: {{selected.id}}</small><small class="ys-record">Record ID: {{selected.recordId}}</small></div></div>
+      <div class="ys-actions" *ngIf="state==='ready'||state==='result'"><button *ngIf="state==='ready'" type="button" class="ys-secondary" (click)="reload()">Uppdatera urval</button><button *ngIf="state==='result'&&!confirmed" type="button" class="ys-primary" (click)="confirm()">{{cfg.confirmLabel}} →</button><span *ngIf="state==='result'&&confirmed" class="ys-confirmed">✓ Valet bekräftat</span><button *ngIf="state==='result'&&cfg.allowRespin==='true'" type="button" class="ys-secondary" (click)="reset()">Snurra igen</button><button *ngIf="state==='result'&&cfg.presentation==='popup'" type="button" class="ys-secondary" (click)="close()">Stäng</button></div>
+    </section>
+  </div>
+</div>

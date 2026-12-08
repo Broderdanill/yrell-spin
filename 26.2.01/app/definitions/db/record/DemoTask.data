@@ -1,0 +1,257 @@
+begin schema data
+   name           : com.yrell.spin:DemoTask
+   data-mapping   : <?xml version="1.0" encoding="utf-8"?><arDocMapping xmlns="urn:remedy:schemas:ars" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version=
+   data-mapping   : "1.0">    <element name="entryList">        <formMapping>            <form foreignKeyId="1" formName="com.yrell.spin:DemoTask" mapType="embedd
+   data-mapping   : ed" primaryKeyId="1"/>            <element name="entryItem">                <element dataType="string" name="f1_Display_ID">                  
+   data-mapping   :   <fieldMapping arFieldId="1"/>                </element>                <element dataType="string" name="f2_Created_By">                    <
+   data-mapping   : fieldMapping arFieldId="2"/>                </element>                <element dataType="dateTime" name="f3_Created_Date">                    
+   data-mapping   : <fieldMapping arFieldId="3"/>                </element>                <element dataType="string" name="f4_Assignee">                    <fiel
+   data-mapping   : dMapping arFieldId="4"/>                </element>                <element dataType="string" name="f5_Modified_By">                    <fieldM
+   data-mapping   : apping arFieldId="5"/>                </element>                <element dataType="dateTime" name="f6_Modified_Date">                    <fiel
+   data-mapping   : dMapping arFieldId="6"/>                </element>                <element dataType="string" name="f7_Status">                    <fieldMappin
+   data-mapping   : g arFieldId="7"/>                </element>                <element dataType="string" name="f8_Description">                    <fieldMapping 
+   data-mapping   : arFieldId="8"/>                </element>                <element dataType="string" name="f16_Notifier_Listening">                    <fieldMa
+   data-mapping   : pping arFieldId="16"/>                </element>                <element dataType="string" name="f379__ID">                    <fieldMapping a
+   data-mapping   : rFieldId="379"/>                </element>                <element dataType="string" name="f536870_13_Selection_ID">                    <field
+   data-mapping   : Mapping arFieldId="536870913"/>                </element>                <element dataType="string" name="f536870_14_Label">                  
+   data-mapping   :   <fieldMapping arFieldId="536870914"/>                </element>                <element dataType="string" name="f536870_15_Category">       
+   data-mapping   :              <fieldMapping arFieldId="536870915"/>                </element>                <element dataType="string" name="f536870_16_Priorit
+   data-mapping   : y">                    <fieldMapping arFieldId="536870916"/>                </element>                <element dataType="string" name="f536870
+   data-mapping   : _17_Details">                    <fieldMapping arFieldId="536870917"/>                </element>                <element dataType="int" name="
+   data-mapping   : f536870_18_Weight">                    <fieldMapping arFieldId="536870918"/>                </element>                <element dataType="strin
+   data-mapping   : g" name="f536870_19_Enabled">                    <fieldMapping arFieldId="536870919"/>                </element>            </element>       
+   data-mapping   :  </formMapping>    </element></arDocMapping>
+   data           : <?xml version="1.0" encoding="utf-8"?><entryList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchem
+   data           : a"><entryItem><f1_Display_ID>000000000000001</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T00:00:00+00:00</f3_Cre
+   data           : ated_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T00:00:00+00:00</f6_Modified_Date><f7_St
+   data           : atus>New</f7_Status><f8_Description>Granska dokumentation</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID
+   data           : >OABLOGLLNJOJPBAPJHLNFNFEBCOAMGLL</f379__ID><f536870_13_Selection_ID>TASK-001</f536870_13_Selection_ID><f536870_14_Label>Granska dokumentation 1<
+   data           : /f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Granska doku
+   data           : mentation</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Displa
+   data           : y_ID>000000000000002</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T01:00:00+00:00</f3_Created_Date><f4_Assignee x
+   data           : si:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T01:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_
+   data           : Description>Följ upp leverans</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>GDJINBCKFBGEPBPGEPGEECKBEAN
+   data           : MNMOC</f379__ID><f536870_13_Selection_ID>TASK-002</f536870_13_Selection_ID><f536870_14_Label>Följ upp leverans 2</f536870_14_Label><f536870_15_Ca
+   data           : tegory>DemoTask</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Följ upp leverans</f536870_17_Details><f5368
+   data           : 70_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000003</f1_Display_ID>
+   data           : <f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T02:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo
+   data           : </f5_Modified_By><f6_Modified_Date>2026-11-01T02:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Verifiera integration</f
+   data           : 8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>MMDIKJKMDEHMGCLKNDJHCPCMJBCEAOPI</f379__ID><f536870_13_Sele
+   data           : ction_ID>TASK-003</f536870_13_Selection_ID><f536870_14_Label>Verifiera integration 3</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_
+   data           : Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Verifiera integration</f536870_17_Details><f536870_18_Weight>1</f536870_
+   data           : 18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000004</f1_Display_ID><f2_Created_By>Demo</f2_
+   data           : Created_By><f3_Created_Date>2026-11-01T03:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Mod
+   data           : ified_Date>2026-11-01T03:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Uppdatera testfall</f8_Description><f16_Notifier
+   data           : _Listening>Not Listening</f16_Notifier_Listening><f379__ID>LAIMDHJBPDACLHPHDCCCFGELFJJNKEHD</f379__ID><f536870_13_Selection_ID>TASK-004</f536870_
+   data           : 13_Selection_ID><f536870_14_Label>Uppdatera testfall 4</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>
+   data           : 1</f536870_16_Priority><f536870_17_Details>Uppdatera testfall</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</
+   data           : f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000005</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-
+   data           : 11-01T04:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T04:00:00+00
+   data           : :00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Kontrollera loggar</f8_Description><f16_Notifier_Listening>Not Listening</f16_Not
+   data           : ifier_Listening><f379__ID>HIKCJJFACCBDFEHCDNPMGAMEJJCFELNE</f379__ID><f536870_13_Selection_ID>TASK-005</f536870_13_Selection_ID><f536870_14_Label
+   data           : >Kontrollera loggar 5</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_1
+   data           : 7_Details>Kontrollera loggar</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><e
+   data           : ntryItem><f1_Display_ID>000000000000006</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T05:00:00+00:00</f3_Created_
+   data           : Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T05:00:00+00:00</f6_Modified_Date><f7_Status>
+   data           : New</f7_Status><f8_Description>Genomför kodgranskning</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>DNF
+   data           : GLDMMCCJGKDKBGHPABEFPHCPDGAKN</f379__ID><f536870_13_Selection_ID>TASK-006</f536870_13_Selection_ID><f536870_14_Label>Genomför kodgranskning 6</f5
+   data           : 36870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Genomför kodgra
+   data           : nskning</f536870_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_
+   data           : ID>000000000000007</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T06:00:00+00:00</f3_Created_Date><f4_Assignee xsi
+   data           : :nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T06:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_De
+   data           : scription>Planera test</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>BLBHPJLMPNEIEKMMFOJGPJHBFKDBDILN</
+   data           : f379__ID><f536870_13_Selection_ID>TASK-007</f536870_13_Selection_ID><f536870_14_Label>Planera test 7</f536870_14_Label><f536870_15_Category>DemoT
+   data           : ask</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Planera test</f536870_17_Details><f536870_18_Weight>5</f
+   data           : 536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000008</f1_Display_ID><f2_Created_By>De
+   data           : mo</f2_Created_By><f3_Created_Date>2026-11-01T07:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By>
+   data           : <f6_Modified_Date>2026-11-01T07:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Följ upp incident</f8_Description><f16_No
+   data           : tifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>ONMFJADHDNHMMOGBGPHLFKDAFDIMBJPM</f379__ID><f536870_13_Selection_ID>TASK-008</f5
+   data           : 36870_13_Selection_ID><f536870_14_Label>Följ upp incident 8</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Prio
+   data           : rity>2</f536870_16_Priority><f536870_17_Details>Följ upp incident</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled
+   data           : >Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000009</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2
+   data           : 026-11-01T08:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T08:00:0
+   data           : 0+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Granska dokumentation</f8_Description><f16_Notifier_Listening>Not Listening</
+   data           : f16_Notifier_Listening><f379__ID>MCFLFFCFLDALMNCCALHNIEHIMKEGMOLC</f379__ID><f536870_13_Selection_ID>TASK-009</f536870_13_Selection_ID><f536870_1
+   data           : 4_Label>Granska dokumentation 9</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority>
+   data           : <f536870_17_Details>Granska dokumentation</f536870_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled><
+   data           : /entryItem><entryItem><f1_Display_ID>000000000000010</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T09:00:00+00:00
+   data           : </f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T09:00:00+00:00</f6_Modified_Dat
+   data           : e><f7_Status>New</f7_Status><f8_Description>Följ upp leverans</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379
+   data           : __ID>GMCFFEBNGHLAFCCHKFOKMMJGPFOKNFFJ</f379__ID><f536870_13_Selection_ID>TASK-010</f536870_13_Selection_ID><f536870_14_Label>Följ upp leverans 10
+   data           : </f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Följ upp le
+   data           : verans</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_I
+   data           : D>000000000000011</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T10:00:00+00:00</f3_Created_Date><f4_Assignee xsi:
+   data           : nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T10:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Des
+   data           : cription>Verifiera integration</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>EKIMPJJLLJMDHPNMLGEICANJOM
+   data           : LOGINA</f379__ID><f536870_13_Selection_ID>TASK-011</f536870_13_Selection_ID><f536870_14_Label>Verifiera integration 11</f536870_14_Label><f536870
+   data           : _15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Verifiera integration</f536870_17_Deta
+   data           : ils><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000012</f1_D
+   data           : isplay_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T11:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modifi
+   data           : ed_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T11:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Uppdatera test
+   data           : fall</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>MNDINMLHDHBMBLHMGJODMKFOLLJCPAHM</f379__ID><f536870_
+   data           : 13_Selection_ID>TASK-012</f536870_13_Selection_ID><f536870_14_Label>Uppdatera testfall 12</f536870_14_Label><f536870_15_Category>DemoTask</f53687
+   data           : 0_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Uppdatera testfall</f536870_17_Details><f536870_18_Weight>1</f53687
+   data           : 0_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000013</f1_Display_ID><f2_Created_By>Demo</f
+   data           : 2_Created_By><f3_Created_Date>2026-11-01T12:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_M
+   data           : odified_Date>2026-11-01T12:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Kontrollera loggar</f8_Description><f16_Notifi
+   data           : er_Listening>Not Listening</f16_Notifier_Listening><f379__ID>ILKGFFGOKFGOAFFBLIPNBEGADFLPNPJA</f379__ID><f536870_13_Selection_ID>TASK-013</f53687
+   data           : 0_13_Selection_ID><f536870_14_Label>Kontrollera loggar 13</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priori
+   data           : ty>1</f536870_16_Priority><f536870_17_Details>Kontrollera loggar</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>
+   data           : Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000014</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>20
+   data           : 26-11-01T13:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T13:00:00
+   data           : +00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Genomför kodgranskning</f8_Description><f16_Notifier_Listening>Not Listening</
+   data           : f16_Notifier_Listening><f379__ID>JBLBIICOENNPOEOPMPFMPBCCBCOBNGAM</f379__ID><f536870_13_Selection_ID>TASK-014</f536870_13_Selection_ID><f536870_1
+   data           : 4_Label>Genomför kodgranskning 14</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priorit
+   data           : y><f536870_17_Details>Genomför kodgranskning</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enable
+   data           : d></entryItem><entryItem><f1_Display_ID>000000000000015</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T14:00:00+00
+   data           : :00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T14:00:00+00:00</f6_Modified_
+   data           : Date><f7_Status>New</f7_Status><f8_Description>Planera test</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__
+   data           : ID>MLCLKEEFLFGAEOANOABBHNMGDBACAOBO</f379__ID><f536870_13_Selection_ID>TASK-015</f536870_13_Selection_ID><f536870_14_Label>Planera test 15</f5368
+   data           : 70_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Planera test</f536
+   data           : 870_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>0000000000
+   data           : 00016</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T15:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /
+   data           : ><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T15:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Föl
+   data           : j upp incident</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>NFMBJPLBHDILDABHIFLBGIONADGLMOML</f379__ID
+   data           : ><f536870_13_Selection_ID>TASK-016</f536870_13_Selection_ID><f536870_14_Label>Följ upp incident 16</f536870_14_Label><f536870_15_Category>DemoTas
+   data           : k</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Följ upp incident</f536870_17_Details><f536870_18_Weight>5
+   data           : </f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000017</f1_Display_ID><f2_Created_By
+   data           : >Demo</f2_Created_By><f3_Created_Date>2026-11-01T16:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_
+   data           : By><f6_Modified_Date>2026-11-01T16:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Granska dokumentation</f8_Description>
+   data           : <f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>AFNBBHJEFNPDMJECFFGCBKFKAJHMAGIG</f379__ID><f536870_13_Selection_ID>TASK-
+   data           : 017</f536870_13_Selection_ID><f536870_14_Label>Granska dokumentation 17</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f53
+   data           : 6870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Granska dokumentation</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f5
+   data           : 36870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000018</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f
+   data           : 3_Created_Date>2026-11-01T17:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>20
+   data           : 26-11-01T17:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Följ upp leverans</f8_Description><f16_Notifier_Listening>Not
+   data           :  Listening</f16_Notifier_Listening><f379__ID>MDACABEHDOOFHONELJOHLFBHOJFNBIII</f379__ID><f536870_13_Selection_ID>TASK-018</f536870_13_Selection_I
+   data           : D><f536870_14_Label>Följ upp leverans 18</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>3</f536870_16_
+   data           : Priority><f536870_17_Details>Följ upp leverans</f536870_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enab
+   data           : led></entryItem><entryItem><f1_Display_ID>000000000000019</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T18:00:00+
+   data           : 00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T18:00:00+00:00</f6_Modifie
+   data           : d_Date><f7_Status>New</f7_Status><f8_Description>Verifiera integration</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listen
+   data           : ing><f379__ID>PLMAHOBGPIDNHCBCFKLABFBFGJECNEEN</f379__ID><f536870_13_Selection_ID>TASK-019</f536870_13_Selection_ID><f536870_14_Label>Verifiera i
+   data           : ntegration 19</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Detail
+   data           : s>Verifiera integration</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryI
+   data           : tem><f1_Display_ID>000000000000020</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T19:00:00+00:00</f3_Created_Date>
+   data           : <f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T19:00:00+00:00</f6_Modified_Date><f7_Status>New</
+   data           : f7_Status><f8_Description>Uppdatera testfall</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>NJMACGEIOLLL
+   data           : OJKBLJIMPBDLPCEEHEGK</f379__ID><f536870_13_Selection_ID>TASK-020</f536870_13_Selection_ID><f536870_14_Label>Uppdatera testfall 20</f536870_14_Lab
+   data           : el><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Uppdatera testfall</f536870
+   data           : _17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>0000000000000
+   data           : 21</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T20:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f
+   data           : 5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T20:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Kontro
+   data           : llera loggar</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>JKDILHBBAJIMKGOBALMBAENPIBPGDPHA</f379__ID><
+   data           : f536870_13_Selection_ID>TASK-021</f536870_13_Selection_ID><f536870_14_Label>Kontrollera loggar 21</f536870_14_Label><f536870_15_Category>DemoTask
+   data           : </f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Kontrollera loggar</f536870_17_Details><f536870_18_Weight>1
+   data           : </f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000022</f1_Display_ID><f2_Created_By
+   data           : >Demo</f2_Created_By><f3_Created_Date>2026-11-01T21:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_
+   data           : By><f6_Modified_Date>2026-11-01T21:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Genomför kodgranskning</f8_Description
+   data           : ><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>CMMOOGJLMDDKMAIMNEBEGIMILCOPONEE</f379__ID><f536870_13_Selection_ID>TASK
+   data           : -022</f536870_13_Selection_ID><f536870_14_Label>Genomför kodgranskning 22</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f
+   data           : 536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Genomför kodgranskning</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight>
+   data           : <f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000023</f1_Display_ID><f2_Created_By>Demo</f2_Created_By
+   data           : ><f3_Created_Date>2026-11-01T22:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date
+   data           : >2026-11-01T22:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Planera test</f8_Description><f16_Notifier_Listening>Not L
+   data           : istening</f16_Notifier_Listening><f379__ID>KPNKKPLFPPIIGAPKFOKKJHFCCOEOFLAA</f379__ID><f536870_13_Selection_ID>TASK-023</f536870_13_Selection_ID>
+   data           : <f536870_14_Label>Planera test 23</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priorit
+   data           : y><f536870_17_Details>Planera test</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryI
+   data           : tem><entryItem><f1_Display_ID>000000000000024</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T23:00:00+00:00</f3_Cr
+   data           : eated_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T23:00:00+00:00</f6_Modified_Date><f7_S
+   data           : tatus>New</f7_Status><f8_Description>Följ upp incident</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>DG
+   data           : OIFCCIEMFDMGFLKKAOHLCEDKBIKPJO</f379__ID><f536870_13_Selection_ID>TASK-024</f536870_13_Selection_ID><f536870_14_Label>Följ upp incident 24</f5368
+   data           : 70_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Följ upp incident<
+   data           : /f536870_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>00000
+   data           : 0000000025</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-02T00:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="tr
+   data           : ue" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-02T00:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Descriptio
+   data           : n>Granska dokumentation</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>CKAAPBENNHFJAGOIAHNEKNAPLNJPNJNE<
+   data           : /f379__ID><f536870_13_Selection_ID>TASK-025</f536870_13_Selection_ID><f536870_14_Label>Granska dokumentation 25</f536870_14_Label><f536870_15_Cat
+   data           : egory>DemoTask</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Granska dokumentation</f536870_17_Details><f5
+   data           : 36870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000026</f1_Display_
+   data           : ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-02T01:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>D
+   data           : emo</f5_Modified_By><f6_Modified_Date>2026-11-02T01:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Följ upp leverans</f8
+   data           : _Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>JEBGNCLBEFHNDIGKLLAEGHHLMCOBOPCC</f379__ID><f536870_13_Selec
+   data           : tion_ID>TASK-026</f536870_13_Selection_ID><f536870_14_Label>Följ upp leverans 26</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Cate
+   data           : gory><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Följ upp leverans</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weigh
+   data           : t><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000027</f1_Display_ID><f2_Created_By>Demo</f2_Created_
+   data           : By><f3_Created_Date>2026-11-02T02:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Da
+   data           : te>2026-11-02T02:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Verifiera integration</f8_Description><f16_Notifier_List
+   data           : ening>Not Listening</f16_Notifier_Listening><f379__ID>PALHPPNNOKAMDKNJEHLOLBAMJKBEJEAA</f379__ID><f536870_13_Selection_ID>TASK-027</f536870_13_Se
+   data           : lection_ID><f536870_14_Label>Verifiera integration 27</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>3
+   data           : </f536870_16_Priority><f536870_17_Details>Verifiera integration</f536870_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y
+   data           : </f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000028</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>202
+   data           : 6-11-02T03:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-02T03:00:00+
+   data           : 00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Uppdatera testfall</f8_Description><f16_Notifier_Listening>Not Listening</f16_N
+   data           : otifier_Listening><f379__ID>FKJHHGJKACDJEGKKDPMBNOKJFACPFIAG</f379__ID><f536870_13_Selection_ID>TASK-028</f536870_13_Selection_ID><f536870_14_Lab
+   data           : el>Uppdatera testfall 28</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f53687
+   data           : 0_17_Details>Uppdatera testfall</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem
+   data           : ><entryItem><f1_Display_ID>000000000000029</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-02T04:00:00+00:00</f3_Creat
+   data           : ed_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-02T04:00:00+00:00</f6_Modified_Date><f7_Stat
+   data           : us>New</f7_Status><f8_Description>Kontrollera loggar</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>OKLF
+   data           : JPMGNKBIKEHJNBJPGPPFOPPJBGKO</f379__ID><f536870_13_Selection_ID>TASK-029</f536870_13_Selection_ID><f536870_14_Label>Kontrollera loggar 29</f53687
+   data           : 0_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Kontrollera loggar<
+   data           : /f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>00000
+   data           : 0000000030</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-02T05:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="tr
+   data           : ue" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-02T05:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Descriptio
+   data           : n>Genomför kodgranskning</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>HDPMGCFECHDHAOBDLNAHMFFMOBNEFPKF
+   data           : </f379__ID><f536870_13_Selection_ID>TASK-030</f536870_13_Selection_ID><f536870_14_Label>Genomför kodgranskning 30</f536870_14_Label><f536870_15_C
+   data           : ategory>DemoTask</f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Genomför kodgranskning</f536870_17_Details>
+   data           : <f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000031</f1_Displ
+   data           : ay_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-02T06:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_B
+   data           : y>Demo</f5_Modified_By><f6_Modified_Date>2026-11-02T06:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Planera test</f8_D
+   data           : escription><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>JINAPFIJFJAGCEJPFIDDFEGAPCLNPCHM</f379__ID><f536870_13_Selecti
+   data           : on_ID>TASK-031</f536870_13_Selection_ID><f536870_14_Label>Planera test 31</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f
+   data           : 536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Planera test</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_1
+   data           : 9_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000032</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Creat
+   data           : ed_Date>2026-11-02T07:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-0
+   data           : 2T07:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Följ upp incident</f8_Description><f16_Notifier_Listening>Not Listen
+   data           : ing</f16_Notifier_Listening><f379__ID>HLFCMLNEOPEICHJJNEMOFKGHHHOAJMAN</f379__ID><f536870_13_Selection_ID>TASK-032</f536870_13_Selection_ID><f536
+   data           : 870_14_Label>Följ upp incident 32</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priorit
+   data           : y><f536870_17_Details>Följ upp incident</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></e
+   data           : ntryItem><entryItem><f1_Display_ID>000000000000033</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-02T08:00:00+00:00</
+   data           : f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-02T08:00:00+00:00</f6_Modified_Date>
+   data           : <f7_Status>New</f7_Status><f8_Description>Granska dokumentation</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f3
+   data           : 79__ID>CMDNLLKPEGCHNBMGHHGLDKOHNNLMEAAP</f379__ID><f536870_13_Selection_ID>TASK-033</f536870_13_Selection_ID><f536870_14_Label>Granska dokumentat
+   data           : ion 33</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Grans
+   data           : ka dokumentation</f536870_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1
+   data           : _Display_ID>000000000000034</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-02T09:00:00+00:00</f3_Created_Date><f4_Ass
+   data           : ignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-02T09:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Stat
+   data           : us><f8_Description>Följ upp leverans</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>PNONEFGJJCGDKPIEKGCJ
+   data           : DKBJENBLFKBJ</f379__ID><f536870_13_Selection_ID>TASK-034</f536870_13_Selection_ID><f536870_14_Label>Följ upp leverans 34</f536870_14_Label><f5368
+   data           : 70_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Följ upp leverans</f536870_17_Detail
+   data           : s><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000035</f1_Dis
+   data           : play_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-02T10:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified
+   data           : _By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-02T10:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Verifiera integr
+   data           : ation</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>OINNEOKIJEGDMMAIPFHBJJPAACNOPNBB</f379__ID><f536870
+   data           : _13_Selection_ID>TASK-035</f536870_13_Selection_ID><f536870_14_Label>Verifiera integration 35</f536870_14_Label><f536870_15_Category>DemoTask</f5
+   data           : 36870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Verifiera integration</f536870_17_Details><f536870_18_Weight>2<
+   data           : /f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000036</f1_Display_ID><f2_Created_By>
+   data           : Demo</f2_Created_By><f3_Created_Date>2026-11-02T11:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_B
+   data           : y><f6_Modified_Date>2026-11-02T11:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Uppdatera testfall</f8_Description><f16
+   data           : _Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>MPMGACAEHKPCAIEPFDDFCIIPNMNHLNIH</f379__ID><f536870_13_Selection_ID>TASK-036<
+   data           : /f536870_13_Selection_ID><f536870_14_Label>Uppdatera testfall 36</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16
+   data           : _Priority>3</f536870_16_Priority><f536870_17_Details>Uppdatera testfall</f536870_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_E
+   data           : nabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000037</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_
+   data           : Date>2026-11-02T12:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-02T1
+   data           : 2:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Kontrollera loggar</f8_Description><f16_Notifier_Listening>Not Listenin
+   data           : g</f16_Notifier_Listening><f379__ID>FAMIFKGPEPHAFAFABPJHGOENNMMLMNKL</f379__ID><f536870_13_Selection_ID>TASK-037</f536870_13_Selection_ID><f53687
+   data           : 0_14_Label>Kontrollera loggar 37</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority
+   data           : ><f536870_17_Details>Kontrollera loggar</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>N</f536870_19_Enabled></e
+   data           : ntryItem><entryItem><f1_Display_ID>000000000000038</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-02T13:00:00+00:00</
+   data           : f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-02T13:00:00+00:00</f6_Modified_Date>
+   data           : <f7_Status>New</f7_Status><f8_Description>Genomför kodgranskning</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f
+   data           : 379__ID>NNJJEEFCFDNGNMNINKGHFENNIEPNNNCB</f379__ID><f536870_13_Selection_ID>TASK-038</f536870_13_Selection_ID><f536870_14_Label>Genomför kodgrans
+   data           : kning 38</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Gen
+   data           : omför kodgranskning</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>N</f536870_19_Enabled></entryItem><entryItem>
+   data           : <f1_Display_ID>000000000000039</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-02T14:00:00+00:00</f3_Created_Date><f4_
+   data           : Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-02T14:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_S
+   data           : tatus><f8_Description>Planera test</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>MFFIJBCPHJHCBNMBDHIPGB
+   data           : CABIDIMBNJ</f379__ID><f536870_13_Selection_ID>TASK-039</f536870_13_Selection_ID><f536870_14_Label>Planera test 39</f536870_14_Label><f536870_15_C
+   data           : ategory>DemoTask</f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Planera test</f536870_17_Details><f536870_1
+   data           : 8_Weight>1</f536870_18_Weight><f536870_19_Enabled>N</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000040</f1_Display_ID><f2_
+   data           : Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-02T15:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5
+   data           : _Modified_By><f6_Modified_Date>2026-11-02T15:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Följ upp incident</f8_Descri
+   data           : ption><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>DLLNDIAPFCNIAHMAHDLPHCHEBIBPPFAL</f379__ID><f536870_13_Selection_ID
+   data           : >TASK-040</f536870_13_Selection_ID><f536870_14_Label>Följ upp incident 40</f536870_14_Label><f536870_15_Category>DemoTask</f536870_15_Category><f
+   data           : 536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Följ upp incident</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536
+   data           : 870_19_Enabled>N</f536870_19_Enabled></entryItem></entryList>
+end

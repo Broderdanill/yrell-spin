@@ -1,0 +1,138 @@
+begin schema data
+   name           : com.yrell.spin:DemoPerson
+   data-mapping   : <?xml version="1.0" encoding="utf-8"?><arDocMapping xmlns="urn:remedy:schemas:ars" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version=
+   data-mapping   : "1.0">    <element name="entryList">        <formMapping>            <form foreignKeyId="1" formName="com.yrell.spin:DemoPerson" mapType="embe
+   data-mapping   : dded" primaryKeyId="1"/>            <element name="entryItem">                <element dataType="string" name="f1_Display_ID">                
+   data-mapping   :     <fieldMapping arFieldId="1"/>                </element>                <element dataType="string" name="f2_Created_By">                   
+   data-mapping   :  <fieldMapping arFieldId="2"/>                </element>                <element dataType="dateTime" name="f3_Created_Date">                  
+   data-mapping   :   <fieldMapping arFieldId="3"/>                </element>                <element dataType="string" name="f4_Assignee">                    <fi
+   data-mapping   : eldMapping arFieldId="4"/>                </element>                <element dataType="string" name="f5_Modified_By">                    <fiel
+   data-mapping   : dMapping arFieldId="5"/>                </element>                <element dataType="dateTime" name="f6_Modified_Date">                    <fi
+   data-mapping   : eldMapping arFieldId="6"/>                </element>                <element dataType="string" name="f7_Status">                    <fieldMapp
+   data-mapping   : ing arFieldId="7"/>                </element>                <element dataType="string" name="f8_Description">                    <fieldMappin
+   data-mapping   : g arFieldId="8"/>                </element>                <element dataType="string" name="f16_Notifier_Listening">                    <field
+   data-mapping   : Mapping arFieldId="16"/>                </element>                <element dataType="string" name="f379__ID">                    <fieldMapping
+   data-mapping   :  arFieldId="379"/>                </element>                <element dataType="string" name="f536870_13_Selection_ID">                    <fie
+   data-mapping   : ldMapping arFieldId="536870913"/>                </element>                <element dataType="string" name="f536870_14_Label">                
+   data-mapping   :     <fieldMapping arFieldId="536870914"/>                </element>                <element dataType="string" name="f536870_15_Category">     
+   data-mapping   :                <fieldMapping arFieldId="536870915"/>                </element>                <element dataType="string" name="f536870_16_Prior
+   data-mapping   : ity">                    <fieldMapping arFieldId="536870916"/>                </element>                <element dataType="string" name="f5368
+   data-mapping   : 70_17_Details">                    <fieldMapping arFieldId="536870917"/>                </element>                <element dataType="int" name
+   data-mapping   : ="f536870_18_Weight">                    <fieldMapping arFieldId="536870918"/>                </element>                <element dataType="str
+   data-mapping   : ing" name="f536870_19_Enabled">                    <fieldMapping arFieldId="536870919"/>                </element>            </element>     
+   data-mapping   :    </formMapping>    </element></arDocMapping>
+   data           : <?xml version="1.0" encoding="utf-8"?><entryList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchem
+   data           : a"><entryItem><f1_Display_ID>000000000000001</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T00:00:00+00:00</f3_Cre
+   data           : ated_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T00:00:00+00:00</f6_Modified_Date><f7_St
+   data           : atus>New</f7_Status><f8_Description>Demoperson</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>NPBNEJBPGG
+   data           : PIIEEJCLGDHBLDGICEGINM</f379__ID><f536870_13_Selection_ID>PERSON-001</f536870_13_Selection_ID><f536870_14_Label>Anna Lind</f536870_14_Label><f536
+   data           : 870_15_Category>DemoPerson</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f
+   data           : 536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000002</f1_Display
+   data           : _ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T01:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>
+   data           : Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T01:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoperson</f8_Descr
+   data           : iption><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>PMMDMOMBHPEMOLOPKNIGGLGHMPBMCCLN</f379__ID><f536870_13_Selection_I
+   data           : D>PERSON-002</f536870_13_Selection_ID><f536870_14_Label>Erik Holm</f536870_14_Label><f536870_15_Category>DemoPerson</f536870_15_Category><f536870
+   data           : _16_Priority>2</f536870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enable
+   data           : d>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000003</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>
+   data           : 2026-11-01T02:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T02:00:
+   data           : 00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoperson</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifi
+   data           : er_Listening><f379__ID>JAFGMECPKILELDAEBCFILEFJFMMMIAMD</f379__ID><f536870_13_Selection_ID>PERSON-003</f536870_13_Selection_ID><f536870_14_Label>
+   data           : Lisa Berg</f536870_14_Label><f536870_15_Category>DemoPerson</f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>
+   data           : Demoperson</f536870_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Displ
+   data           : ay_ID>000000000000004</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T03:00:00+00:00</f3_Created_Date><f4_Assignee 
+   data           : xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T03:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8
+   data           : _Description>Demoperson</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>EFJFDABBPILPKEDHOOKJOBCHOBABKFHI<
+   data           : /f379__ID><f536870_13_Selection_ID>PERSON-004</f536870_13_Selection_ID><f536870_14_Label>Johan Ek</f536870_14_Label><f536870_15_Category>DemoPers
+   data           : on</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f536870_18_Weight>5</f536
+   data           : 870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000005</f1_Display_ID><f2_Created_By>Demo<
+   data           : /f2_Created_By><f3_Created_Date>2026-11-01T04:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6
+   data           : _Modified_Date>2026-11-01T04:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoperson</f8_Description><f16_Notifier_Lis
+   data           : tening>Not Listening</f16_Notifier_Listening><f379__ID>FPAIKFLHDNOMOHEKEDKLLBDANBGCGMNC</f379__ID><f536870_13_Selection_ID>PERSON-005</f536870_13
+   data           : _Selection_ID><f536870_14_Label>Sofia Nilsson</f536870_14_Label><f536870_15_Category>DemoPerson</f536870_15_Category><f536870_16_Priority>2</f536
+   data           : 870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enab
+   data           : led></entryItem><entryItem><f1_Display_ID>000000000000006</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T05:00:00+
+   data           : 00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T05:00:00+00:00</f6_Modifie
+   data           : d_Date><f7_Status>New</f7_Status><f8_Description>Demoperson</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__
+   data           : ID>JLNPCCBEEMADEBKEFPHHIHMIAAAOAMBF</f379__ID><f536870_13_Selection_ID>PERSON-006</f536870_13_Selection_ID><f536870_14_Label>David Lund</f536870_
+   data           : 14_Label><f536870_15_Category>DemoPerson</f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Demoperson</f536870
+   data           : _17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>0000000000000
+   data           : 07</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T06:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f
+   data           : 5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T06:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demope
+   data           : rson</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>HJNGLOFLEEAJHDAACBFGEHAFCCNDOCMN</f379__ID><f536870_
+   data           : 13_Selection_ID>PERSON-007</f536870_13_Selection_ID><f536870_14_Label>Elin Larsson</f536870_14_Label><f536870_15_Category>DemoPerson</f536870_15_
+   data           : Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><
+   data           : f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000008</f1_Display_ID><f2_Created_By>Demo</f2_Created_By>
+   data           : <f3_Created_Date>2026-11-01T07:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>
+   data           : 2026-11-01T07:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoperson</f8_Description><f16_Notifier_Listening>Not List
+   data           : ening</f16_Notifier_Listening><f379__ID>LHKKPMAOAAGINMMDBHPILOOANMOCDGJI</f379__ID><f536870_13_Selection_ID>PERSON-008</f536870_13_Selection_ID><
+   data           : f536870_14_Label>Markus Dahl</f536870_14_Label><f536870_15_Category>DemoPerson</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><
+   data           : f536870_17_Details>Demoperson</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><
+   data           : entryItem><f1_Display_ID>000000000000009</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T08:00:00+00:00</f3_Created
+   data           : _Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T08:00:00+00:00</f6_Modified_Date><f7_Status
+   data           : >New</f7_Status><f8_Description>Demoperson</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>HLJBLLMNCGIAJL
+   data           : MJIMLDADOEAHEJBJBB</f379__ID><f536870_13_Selection_ID>PERSON-009</f536870_13_Selection_ID><f536870_14_Label>Emma Norberg</f536870_14_Label><f5368
+   data           : 70_15_Category>DemoPerson</f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f5
+   data           : 36870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000010</f1_Display_
+   data           : ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T09:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>D
+   data           : emo</f5_Modified_By><f6_Modified_Date>2026-11-01T09:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoperson</f8_Descri
+   data           : ption><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>FDABFPAMKEIOCKKPGAJDLLGOJMEBBBEH</f379__ID><f536870_13_Selection_ID
+   data           : >PERSON-010</f536870_13_Selection_ID><f536870_14_Label>Karin Pettersson</f536870_14_Label><f536870_15_Category>DemoPerson</f536870_15_Category><f
+   data           : 536870_16_Priority>1</f536870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_
+   data           : Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000011</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created
+   data           : _Date>2026-11-01T10:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T
+   data           : 10:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoperson</f8_Description><f16_Notifier_Listening>Not Listening</f16_
+   data           : Notifier_Listening><f379__ID>OMODDIDLIDHICEABJOLBKDPNMDKFBKLL</f379__ID><f536870_13_Selection_ID>PERSON-011</f536870_13_Selection_ID><f536870_14_
+   data           : Label>Martin Åström</f536870_14_Label><f536870_15_Category>DemoPerson</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_1
+   data           : 7_Details>Demoperson</f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem
+   data           : ><f1_Display_ID>000000000000012</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T11:00:00+00:00</f3_Created_Date><f4
+   data           : _Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T11:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_
+   data           : Status><f8_Description>Demoperson</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>PLACILAEEGNOGOKCKFNBPJK
+   data           : IEGBJMFFC</f379__ID><f536870_13_Selection_ID>PERSON-012</f536870_13_Selection_ID><f536870_14_Label>Viktor Sjöberg</f536870_14_Label><f536870_15_C
+   data           : ategory>DemoPerson</f536870_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f536870_1
+   data           : 8_Weight>1</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000013</f1_Display_ID><f2_
+   data           : Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T12:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5
+   data           : _Modified_By><f6_Modified_Date>2026-11-01T12:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoperson</f8_Description><
+   data           : f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>LBMJCBNHOLNHOJBCPPMILGLMEMOPJKLI</f379__ID><f536870_13_Selection_ID>PERSON
+   data           : -013</f536870_13_Selection_ID><f536870_14_Label>Alex Lind</f536870_14_Label><f536870_15_Category>DemoPerson</f536870_15_Category><f536870_16_Prio
+   data           : rity>1</f536870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f53
+   data           : 6870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000014</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-
+   data           : 01T13:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T13:00:00+00:00
+   data           : </f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoperson</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Liste
+   data           : ning><f379__ID>HJCBNLDFOKAEPBJNIPBINADPLKEAPCKI</f379__ID><f536870_13_Selection_ID>PERSON-014</f536870_13_Selection_ID><f536870_14_Label>Sam Ek</
+   data           : f536870_14_Label><f536870_15_Category>DemoPerson</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Demoperson<
+   data           : /f536870_17_Details><f536870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>00000
+   data           : 0000000015</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T14:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="tr
+   data           : ue" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T14:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Descriptio
+   data           : n>Demoperson</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>HACLIJEBENHJINOOFPFOEFCJCDJMBPLG</f379__ID><
+   data           : f536870_13_Selection_ID>PERSON-015</f536870_13_Selection_ID><f536870_14_Label>Robin Berg</f536870_14_Label><f536870_15_Category>DemoPerson</f5368
+   data           : 70_15_Category><f536870_16_Priority>3</f536870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f536870_18_Weight>1</f536870_18_We
+   data           : ight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000016</f1_Display_ID><f2_Created_By>Demo</f2_Creat
+   data           : ed_By><f3_Created_Date>2026-11-01T15:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified
+   data           : _Date>2026-11-01T15:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoperson</f8_Description><f16_Notifier_Listening>No
+   data           : t Listening</f16_Notifier_Listening><f379__ID>EBCBPACGDKNFMLPCECAPLEECIMNPJIAH</f379__ID><f536870_13_Selection_ID>PERSON-016</f536870_13_Selectio
+   data           : n_ID><f536870_14_Label>Kim Holm</f536870_14_Label><f536870_15_Category>DemoPerson</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priorit
+   data           : y><f536870_17_Details>Demoperson</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryIte
+   data           : m><entryItem><f1_Display_ID>000000000000017</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T16:00:00+00:00</f3_Crea
+   data           : ted_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T16:00:00+00:00</f6_Modified_Date><f7_Sta
+   data           : tus>New</f7_Status><f8_Description>Demoperson</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>LFFCFMIJOPG
+   data           : FAFOLDDMAKFCMHJEGLPML</f379__ID><f536870_13_Selection_ID>PERSON-017</f536870_13_Selection_ID><f536870_14_Label>Maja Sand</f536870_14_Label><f5368
+   data           : 70_15_Category>DemoPerson</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f5
+   data           : 36870_18_Weight>2</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000018</f1_Display_
+   data           : ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T17:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>D
+   data           : emo</f5_Modified_By><f6_Modified_Date>2026-11-01T17:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoperson</f8_Descri
+   data           : ption><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>NJHKHKKLNPGNBGHCIGAOELLFJFDLDMND</f379__ID><f536870_13_Selection_ID
+   data           : >PERSON-018</f536870_13_Selection_ID><f536870_14_Label>Oskar Vik</f536870_14_Label><f536870_15_Category>DemoPerson</f536870_15_Category><f536870_
+   data           : 16_Priority>3</f536870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f536870_18_Weight>1</f536870_18_Weight><f536870_19_Enabled
+   data           : >Y</f536870_19_Enabled></entryItem><entryItem><f1_Display_ID>000000000000019</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2
+   data           : 026-11-01T18:00:00+00:00</f3_Created_Date><f4_Assignee xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T18:00:0
+   data           : 0+00:00</f6_Modified_Date><f7_Status>New</f7_Status><f8_Description>Demoperson</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifie
+   data           : r_Listening><f379__ID>EGDGDPMBLHNOEACFPLGKEOJDNLJIJHGF</f379__ID><f536870_13_Selection_ID>PERSON-019</f536870_13_Selection_ID><f536870_14_Label>S
+   data           : ara Nyström</f536870_14_Label><f536870_15_Category>DemoPerson</f536870_15_Category><f536870_16_Priority>1</f536870_16_Priority><f536870_17_Detail
+   data           : s>Demoperson</f536870_17_Details><f536870_18_Weight>5</f536870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem><entryItem><f1_Dis
+   data           : play_ID>000000000000020</f1_Display_ID><f2_Created_By>Demo</f2_Created_By><f3_Created_Date>2026-11-01T19:00:00+00:00</f3_Created_Date><f4_Assigne
+   data           : e xsi:nil="true" /><f5_Modified_By>Demo</f5_Modified_By><f6_Modified_Date>2026-11-01T19:00:00+00:00</f6_Modified_Date><f7_Status>New</f7_Status><
+   data           : f8_Description>Demoperson</f8_Description><f16_Notifier_Listening>Not Listening</f16_Notifier_Listening><f379__ID>IBJLJLEOEEMFPBGCHOKJKPFOFOGNOGN
+   data           : K</f379__ID><f536870_13_Selection_ID>PERSON-020</f536870_13_Selection_ID><f536870_14_Label>Nils Sjö</f536870_14_Label><f536870_15_Category>DemoPe
+   data           : rson</f536870_15_Category><f536870_16_Priority>2</f536870_16_Priority><f536870_17_Details>Demoperson</f536870_17_Details><f536870_18_Weight>2</f5
+   data           : 36870_18_Weight><f536870_19_Enabled>Y</f536870_19_Enabled></entryItem></entryList>
+end
